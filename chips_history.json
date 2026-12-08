@@ -1,4 +1,4310 @@
 {
+  "20261208": {
+    "3481": {
+      "foreignNet": 12267,
+      "trustNet": 13
+    },
+    "2412": {
+      "foreignNet": 8258,
+      "trustNet": 19
+    },
+    "2891": {
+      "foreignNet": 6865,
+      "trustNet": 499
+    },
+    "0052": {
+      "foreignNet": 6005,
+      "trustNet": -320
+    },
+    "6770": {
+      "foreignNet": 5279,
+      "trustNet": 7
+    },
+    "2303": {
+      "foreignNet": 4168,
+      "trustNet": -269
+    },
+    "2449": {
+      "foreignNet": 4596,
+      "trustNet": 2
+    },
+    "2324": {
+      "foreignNet": 3916,
+      "trustNet": 10
+    },
+    "2317": {
+      "foreignNet": 2483,
+      "trustNet": 209
+    },
+    "2880": {
+      "foreignNet": 1709,
+      "trustNet": 817
+    },
+    "9933": {
+      "foreignNet": 3308,
+      "trustNet": -2
+    },
+    "3706": {
+      "foreignNet": 2427,
+      "trustNet": 7
+    },
+    "2002": {
+      "foreignNet": 2399,
+      "trustNet": -2
+    },
+    "2883": {
+      "foreignNet": 1361,
+      "trustNet": 125
+    },
+    "2609": {
+      "foreignNet": 2328,
+      "trustNet": -20
+    },
+    "2356": {
+      "foreignNet": 2774,
+      "trustNet": -687
+    },
+    "3045": {
+      "foreignNet": 1695,
+      "trustNet": 9
+    },
+    "1216": {
+      "foreignNet": 2012,
+      "trustNet": 24
+    },
+    "1301": {
+      "foreignNet": 2234,
+      "trustNet": 14
+    },
+    "6116": {
+      "foreignNet": 1671,
+      "trustNet": 0
+    },
+    "2254": {
+      "foreignNet": 1929,
+      "trustNet": 0
+    },
+    "2845": {
+      "foreignNet": 2345,
+      "trustNet": -476
+    },
+    "1605": {
+      "foreignNet": 1533,
+      "trustNet": -1
+    },
+    "2371": {
+      "foreignNet": 1759,
+      "trustNet": 0
+    },
+    "2542": {
+      "foreignNet": 995,
+      "trustNet": 537
+    },
+    "1808": {
+      "foreignNet": 1554,
+      "trustNet": 0
+    },
+    "2377": {
+      "foreignNet": 1311,
+      "trustNet": 233
+    },
+    "2353": {
+      "foreignNet": 920,
+      "trustNet": 448
+    },
+    "1504": {
+      "foreignNet": 1468,
+      "trustNet": -8
+    },
+    "2501": {
+      "foreignNet": 1237,
+      "trustNet": 0
+    },
+    "4938": {
+      "foreignNet": 1481,
+      "trustNet": -109
+    },
+    "6239": {
+      "foreignNet": 1803,
+      "trustNet": -546
+    },
+    "3702": {
+      "foreignNet": 1472,
+      "trustNet": -28
+    },
+    "1314": {
+      "foreignNet": 1281,
+      "trustNet": 0
+    },
+    "2337": {
+      "foreignNet": 756,
+      "trustNet": 3
+    },
+    "1229": {
+      "foreignNet": 1320,
+      "trustNet": -2
+    },
+    "2382": {
+      "foreignNet": 1012,
+      "trustNet": 158
+    },
+    "2332": {
+      "foreignNet": 1154,
+      "trustNet": 0
+    },
+    "1476": {
+      "foreignNet": 1264,
+      "trustNet": -40
+    },
+    "2820": {
+      "foreignNet": 1159,
+      "trustNet": 0
+    },
+    "4763": {
+      "foreignNet": 1110,
+      "trustNet": 0
+    },
+    "2634": {
+      "foreignNet": 949,
+      "trustNet": 0
+    },
+    "2352": {
+      "foreignNet": 985,
+      "trustNet": -123
+    },
+    "2105": {
+      "foreignNet": 807,
+      "trustNet": -61
+    },
+    "3701": {
+      "foreignNet": 814,
+      "trustNet": 0
+    },
+    "3029": {
+      "foreignNet": 876,
+      "trustNet": -1
+    },
+    "4532": {
+      "foreignNet": 842,
+      "trustNet": 0
+    },
+    "2323": {
+      "foreignNet": 817,
+      "trustNet": -130
+    },
+    "1717": {
+      "foreignNet": 743,
+      "trustNet": 0
+    },
+    "1312": {
+      "foreignNet": 684,
+      "trustNet": 0
+    },
+    "2014": {
+      "foreignNet": 751,
+      "trustNet": 0
+    },
+    "1477": {
+      "foreignNet": 130,
+      "trustNet": 595
+    },
+    "1409": {
+      "foreignNet": 724,
+      "trustNet": 0
+    },
+    "4915": {
+      "foreignNet": 1485,
+      "trustNet": -38
+    },
+    "2498": {
+      "foreignNet": 674,
+      "trustNet": 3
+    },
+    "2376": {
+      "foreignNet": 637,
+      "trustNet": -103
+    },
+    "6446": {
+      "foreignNet": 661,
+      "trustNet": 31
+    },
+    "2489": {
+      "foreignNet": 935,
+      "trustNet": -229
+    },
+    "2481": {
+      "foreignNet": 811,
+      "trustNet": -1
+    },
+    "2548": {
+      "foreignNet": 677,
+      "trustNet": 0
+    },
+    "3042": {
+      "foreignNet": 644,
+      "trustNet": 1
+    },
+    "9105": {
+      "foreignNet": 678,
+      "trustNet": 0
+    },
+    "6962": {
+      "foreignNet": 647,
+      "trustNet": 0
+    },
+    "3231": {
+      "foreignNet": 53,
+      "trustNet": -41
+    },
+    "6919": {
+      "foreignNet": 565,
+      "trustNet": 0
+    },
+    "9945": {
+      "foreignNet": 622,
+      "trustNet": -3
+    },
+    "2104": {
+      "foreignNet": 545,
+      "trustNet": 0
+    },
+    "2301": {
+      "foreignNet": -23,
+      "trustNet": 257
+    },
+    "6191": {
+      "foreignNet": 608,
+      "trustNet": -93
+    },
+    "8110": {
+      "foreignNet": 514,
+      "trustNet": 0
+    },
+    "2426": {
+      "foreignNet": 512,
+      "trustNet": 0
+    },
+    "6153": {
+      "foreignNet": 413,
+      "trustNet": 0
+    },
+    "1722": {
+      "foreignNet": 508,
+      "trustNet": 0
+    },
+    "4958": {
+      "foreignNet": 781,
+      "trustNet": -881
+    },
+    "5469": {
+      "foreignNet": 481,
+      "trustNet": 0
+    },
+    "2360": {
+      "foreignNet": 379,
+      "trustNet": 35
+    },
+    "2547": {
+      "foreignNet": 473,
+      "trustNet": 0
+    },
+    "8039": {
+      "foreignNet": 441,
+      "trustNet": -4
+    },
+    "2385": {
+      "foreignNet": 468,
+      "trustNet": -36
+    },
+    "3673": {
+      "foreignNet": 438,
+      "trustNet": 0
+    },
+    "3022": {
+      "foreignNet": 436,
+      "trustNet": 0
+    },
+    "2892": {
+      "foreignNet": -19059,
+      "trustNet": 19130
+    },
+    "9938": {
+      "foreignNet": 430,
+      "trustNet": 0
+    },
+    "4977": {
+      "foreignNet": 382,
+      "trustNet": 0
+    },
+    "3026": {
+      "foreignNet": 819,
+      "trustNet": -387
+    },
+    "2033": {
+      "foreignNet": 432,
+      "trustNet": 0
+    },
+    "1536": {
+      "foreignNet": 429,
+      "trustNet": 0
+    },
+    "6672": {
+      "foreignNet": 462,
+      "trustNet": 0
+    },
+    "9910": {
+      "foreignNet": 402,
+      "trustNet": -2
+    },
+    "2405": {
+      "foreignNet": 360,
+      "trustNet": 0
+    },
+    "5876": {
+      "foreignNet": 174,
+      "trustNet": 52
+    },
+    "2340": {
+      "foreignNet": 361,
+      "trustNet": 0
+    },
+    "6112": {
+      "foreignNet": 390,
+      "trustNet": 0
+    },
+    "2453": {
+      "foreignNet": 368,
+      "trustNet": 0
+    },
+    "6278": {
+      "foreignNet": 304,
+      "trustNet": 106
+    },
+    "1319": {
+      "foreignNet": 437,
+      "trustNet": 0
+    },
+    "2359": {
+      "foreignNet": 325,
+      "trustNet": 0
+    },
+    "2365": {
+      "foreignNet": 361,
+      "trustNet": 0
+    },
+    "9911": {
+      "foreignNet": 344,
+      "trustNet": 0
+    },
+    "8422": {
+      "foreignNet": 476,
+      "trustNet": 0
+    },
+    "3036": {
+      "foreignNet": 361,
+      "trustNet": -112
+    },
+    "2374": {
+      "foreignNet": 351,
+      "trustNet": 0
+    },
+    "3450": {
+      "foreignNet": 538,
+      "trustNet": -239
+    },
+    "6257": {
+      "foreignNet": 320,
+      "trustNet": 1
+    },
+    "4989": {
+      "foreignNet": 336,
+      "trustNet": 0
+    },
+    "4906": {
+      "foreignNet": 325,
+      "trustNet": 0
+    },
+    "1309": {
+      "foreignNet": 335,
+      "trustNet": 0
+    },
+    "2441": {
+      "foreignNet": 287,
+      "trustNet": -2
+    },
+    "8021": {
+      "foreignNet": 303,
+      "trustNet": 0
+    },
+    "1905": {
+      "foreignNet": 301,
+      "trustNet": 0
+    },
+    "2801": {
+      "foreignNet": -565,
+      "trustNet": 877
+    },
+    "9907": {
+      "foreignNet": 297,
+      "trustNet": -3
+    },
+    "8028": {
+      "foreignNet": 318,
+      "trustNet": 0
+    },
+    "1513": {
+      "foreignNet": 155,
+      "trustNet": 115
+    },
+    "3703": {
+      "foreignNet": 284,
+      "trustNet": 0
+    },
+    "2401": {
+      "foreignNet": 258,
+      "trustNet": 0
+    },
+    "2511": {
+      "foreignNet": 282,
+      "trustNet": 0
+    },
+    "6742": {
+      "foreignNet": 276,
+      "trustNet": 0
+    },
+    "6416": {
+      "foreignNet": 139,
+      "trustNet": 0
+    },
+    "2486": {
+      "foreignNet": 258,
+      "trustNet": 0
+    },
+    "2369": {
+      "foreignNet": 269,
+      "trustNet": 0
+    },
+    "5608": {
+      "foreignNet": 261,
+      "trustNet": 0
+    },
+    "8046": {
+      "foreignNet": 1557,
+      "trustNet": -1426
+    },
+    "3380": {
+      "foreignNet": -25,
+      "trustNet": 284
+    },
+    "2363": {
+      "foreignNet": 269,
+      "trustNet": 0
+    },
+    "2101": {
+      "foreignNet": 247,
+      "trustNet": 0
+    },
+    "2597": {
+      "foreignNet": 249,
+      "trustNet": 0
+    },
+    "8016": {
+      "foreignNet": 237,
+      "trustNet": -1
+    },
+    "8926": {
+      "foreignNet": 247,
+      "trustNet": 0
+    },
+    "6197": {
+      "foreignNet": 230,
+      "trustNet": 0
+    },
+    "2504": {
+      "foreignNet": 249,
+      "trustNet": -6
+    },
+    "2537": {
+      "foreignNet": 239,
+      "trustNet": 0
+    },
+    "1609": {
+      "foreignNet": 240,
+      "trustNet": 0
+    },
+    "2030": {
+      "foreignNet": -2258,
+      "trustNet": 0
+    },
+    "4961": {
+      "foreignNet": 205,
+      "trustNet": 4
+    },
+    "6139": {
+      "foreignNet": 208,
+      "trustNet": -5
+    },
+    "8112": {
+      "foreignNet": -209,
+      "trustNet": 424
+    },
+    "2455": {
+      "foreignNet": -363,
+      "trustNet": 664
+    },
+    "1313": {
+      "foreignNet": 203,
+      "trustNet": 0
+    },
+    "3034": {
+      "foreignNet": 219,
+      "trustNet": -22
+    },
+    "3014": {
+      "foreignNet": 222,
+      "trustNet": -8
+    },
+    "3016": {
+      "foreignNet": 244,
+      "trustNet": 0
+    },
+    "3062": {
+      "foreignNet": 214,
+      "trustNet": 0
+    },
+    "4564": {
+      "foreignNet": 211,
+      "trustNet": 0
+    },
+    "2201": {
+      "foreignNet": 213,
+      "trustNet": 0
+    },
+    "3019": {
+      "foreignNet": 178,
+      "trustNet": 0
+    },
+    "6691": {
+      "foreignNet": 99,
+      "trustNet": 89
+    },
+    "1522": {
+      "foreignNet": 205,
+      "trustNet": 0
+    },
+    "3033": {
+      "foreignNet": 363,
+      "trustNet": -4
+    },
+    "8150": {
+      "foreignNet": 27,
+      "trustNet": 16
+    },
+    "1308": {
+      "foreignNet": 204,
+      "trustNet": 0
+    },
+    "2208": {
+      "foreignNet": 203,
+      "trustNet": 0
+    },
+    "1727": {
+      "foreignNet": -262,
+      "trustNet": 450
+    },
+    "1316": {
+      "foreignNet": 168,
+      "trustNet": 0
+    },
+    "1210": {
+      "foreignNet": 119,
+      "trustNet": 60
+    },
+    "2912": {
+      "foreignNet": 202,
+      "trustNet": -1
+    },
+    "2388": {
+      "foreignNet": -49,
+      "trustNet": 255
+    },
+    "1723": {
+      "foreignNet": 195,
+      "trustNet": 0
+    },
+    "2645": {
+      "foreignNet": 202,
+      "trustNet": -10
+    },
+    "1532": {
+      "foreignNet": 195,
+      "trustNet": 0
+    },
+    "2457": {
+      "foreignNet": 183,
+      "trustNet": 0
+    },
+    "6005": {
+      "foreignNet": 191,
+      "trustNet": 0
+    },
+    "2614": {
+      "foreignNet": 192,
+      "trustNet": 0
+    },
+    "6805": {
+      "foreignNet": 511,
+      "trustNet": -317
+    },
+    "2395": {
+      "foreignNet": -593,
+      "trustNet": 683
+    },
+    "6282": {
+      "foreignNet": 202,
+      "trustNet": -7
+    },
+    "6669": {
+      "foreignNet": -84,
+      "trustNet": 229
+    },
+    "2528": {
+      "foreignNet": 198,
+      "trustNet": 0
+    },
+    "1907": {
+      "foreignNet": 172,
+      "trustNet": 0
+    },
+    "1218": {
+      "foreignNet": 184,
+      "trustNet": 0
+    },
+    "2331": {
+      "foreignNet": 173,
+      "trustNet": 0
+    },
+    "4142": {
+      "foreignNet": 146,
+      "trustNet": 0
+    },
+    "6472": {
+      "foreignNet": 184,
+      "trustNet": 0
+    },
+    "2338": {
+      "foreignNet": 173,
+      "trustNet": 0
+    },
+    "2472": {
+      "foreignNet": 176,
+      "trustNet": 0
+    },
+    "2540": {
+      "foreignNet": 176,
+      "trustNet": 0
+    },
+    "1519": {
+      "foreignNet": 170,
+      "trustNet": 0
+    },
+    "3653": {
+      "foreignNet": 161,
+      "trustNet": -1
+    },
+    "5534": {
+      "foreignNet": 154,
+      "trustNet": 0
+    },
+    "2885": {
+      "foreignNet": -998,
+      "trustNet": 622
+    },
+    "3056": {
+      "foreignNet": 170,
+      "trustNet": 0
+    },
+    "8261": {
+      "foreignNet": 171,
+      "trustNet": 0
+    },
+    "4746": {
+      "foreignNet": 154,
+      "trustNet": 0
+    },
+    "9934": {
+      "foreignNet": 170,
+      "trustNet": 0
+    },
+    "2478": {
+      "foreignNet": 163,
+      "trustNet": 0
+    },
+    "9939": {
+      "foreignNet": 163,
+      "trustNet": 0
+    },
+    "6206": {
+      "foreignNet": 154,
+      "trustNet": -1
+    },
+    "2329": {
+      "foreignNet": 90,
+      "trustNet": 70
+    },
+    "2436": {
+      "foreignNet": 162,
+      "trustNet": 0
+    },
+    "2520": {
+      "foreignNet": 159,
+      "trustNet": 0
+    },
+    "3024": {
+      "foreignNet": 157,
+      "trustNet": 0
+    },
+    "2406": {
+      "foreignNet": 162,
+      "trustNet": 0
+    },
+    "6505": {
+      "foreignNet": 132,
+      "trustNet": -1
+    },
+    "1304": {
+      "foreignNet": 162,
+      "trustNet": 0
+    },
+    "8070": {
+      "foreignNet": 152,
+      "trustNet": 2
+    },
+    "1720": {
+      "foreignNet": 157,
+      "trustNet": 0
+    },
+    "1711": {
+      "foreignNet": 87,
+      "trustNet": 0
+    },
+    "1464": {
+      "foreignNet": 138,
+      "trustNet": 0
+    },
+    "1810": {
+      "foreignNet": 156,
+      "trustNet": 0
+    },
+    "6957": {
+      "foreignNet": 107,
+      "trustNet": 0
+    },
+    "2302": {
+      "foreignNet": 150,
+      "trustNet": 0
+    },
+    "1104": {
+      "foreignNet": 154,
+      "trustNet": 0
+    },
+    "6579": {
+      "foreignNet": 143,
+      "trustNet": 0
+    },
+    "5269": {
+      "foreignNet": 134,
+      "trustNet": 0
+    },
+    "1789": {
+      "foreignNet": 150,
+      "trustNet": 0
+    },
+    "2480": {
+      "foreignNet": 154,
+      "trustNet": 0
+    },
+    "6442": {
+      "foreignNet": 216,
+      "trustNet": -48
+    },
+    "3694": {
+      "foreignNet": 135,
+      "trustNet": 0
+    },
+    "6226": {
+      "foreignNet": 146,
+      "trustNet": 0
+    },
+    "8215": {
+      "foreignNet": 141,
+      "trustNet": 0
+    },
+    "1307": {
+      "foreignNet": 141,
+      "trustNet": 0
+    },
+    "8033": {
+      "foreignNet": 138,
+      "trustNet": 0
+    },
+    "2357": {
+      "foreignNet": 125,
+      "trustNet": -7
+    },
+    "3090": {
+      "foreignNet": 114,
+      "trustNet": 0
+    },
+    "3376": {
+      "foreignNet": 186,
+      "trustNet": 0
+    },
+    "7799": {
+      "foreignNet": 135,
+      "trustNet": 0
+    },
+    "1305": {
+      "foreignNet": 138,
+      "trustNet": 0
+    },
+    "9919": {
+      "foreignNet": 136,
+      "trustNet": 0
+    },
+    "2206": {
+      "foreignNet": 137,
+      "trustNet": 0
+    },
+    "3545": {
+      "foreignNet": 137,
+      "trustNet": 0
+    },
+    "6670": {
+      "foreignNet": 134,
+      "trustNet": 0
+    },
+    "3535": {
+      "foreignNet": 136,
+      "trustNet": 0
+    },
+    "2402": {
+      "foreignNet": 134,
+      "trustNet": 0
+    },
+    "3312": {
+      "foreignNet": 121,
+      "trustNet": 0
+    },
+    "2516": {
+      "foreignNet": 120,
+      "trustNet": 0
+    },
+    "1710": {
+      "foreignNet": 83,
+      "trustNet": 0
+    },
+    "1795": {
+      "foreignNet": 141,
+      "trustNet": 0
+    },
+    "2908": {
+      "foreignNet": 121,
+      "trustNet": 0
+    },
+    "3592": {
+      "foreignNet": 127,
+      "trustNet": -2
+    },
+    "5388": {
+      "foreignNet": 126,
+      "trustNet": -2
+    },
+    "2399": {
+      "foreignNet": 124,
+      "trustNet": 0
+    },
+    "6781": {
+      "foreignNet": 121,
+      "trustNet": 0
+    },
+    "6168": {
+      "foreignNet": 121,
+      "trustNet": 0
+    },
+    "2031": {
+      "foreignNet": 122,
+      "trustNet": -2
+    },
+    "3013": {
+      "foreignNet": 120,
+      "trustNet": 0
+    },
+    "1310": {
+      "foreignNet": 120,
+      "trustNet": 0
+    },
+    "1215": {
+      "foreignNet": 136,
+      "trustNet": -20
+    },
+    "3059": {
+      "foreignNet": 113,
+      "trustNet": -2
+    },
+    "2543": {
+      "foreignNet": 119,
+      "trustNet": 0
+    },
+    "2342": {
+      "foreignNet": 117,
+      "trustNet": 0
+    },
+    "1444": {
+      "foreignNet": 117,
+      "trustNet": 0
+    },
+    "6202": {
+      "foreignNet": 86,
+      "trustNet": 21
+    },
+    "3712": {
+      "foreignNet": 115,
+      "trustNet": 0
+    },
+    "3047": {
+      "foreignNet": 115,
+      "trustNet": 0
+    },
+    "1503": {
+      "foreignNet": 117,
+      "trustNet": -3
+    },
+    "7750": {
+      "foreignNet": 110,
+      "trustNet": -2
+    },
+    "6901": {
+      "foreignNet": 115,
+      "trustNet": 0
+    },
+    "2444": {
+      "foreignNet": 111,
+      "trustNet": 0
+    },
+    "6933": {
+      "foreignNet": 109,
+      "trustNet": 0
+    },
+    "6120": {
+      "foreignNet": 62,
+      "trustNet": 46
+    },
+    "9914": {
+      "foreignNet": 102,
+      "trustNet": 0
+    },
+    "6789": {
+      "foreignNet": 106,
+      "trustNet": 1
+    },
+    "9925": {
+      "foreignNet": 104,
+      "trustNet": 0
+    },
+    "2010": {
+      "foreignNet": 112,
+      "trustNet": -2
+    },
+    "1528": {
+      "foreignNet": 103,
+      "trustNet": 0
+    },
+    "3005": {
+      "foreignNet": 65,
+      "trustNet": -5
+    },
+    "2538": {
+      "foreignNet": 104,
+      "trustNet": 0
+    },
+    "2258": {
+      "foreignNet": 105,
+      "trustNet": 0
+    },
+    "2009": {
+      "foreignNet": 100,
+      "trustNet": 0
+    },
+    "1455": {
+      "foreignNet": 107,
+      "trustNet": 0
+    },
+    "3596": {
+      "foreignNet": 100,
+      "trustNet": 1
+    },
+    "6449": {
+      "foreignNet": 95,
+      "trustNet": 0
+    },
+    "3563": {
+      "foreignNet": 93,
+      "trustNet": 0
+    },
+    "8454": {
+      "foreignNet": 93,
+      "trustNet": 0
+    },
+    "3008": {
+      "foreignNet": -82,
+      "trustNet": 176
+    },
+    "4551": {
+      "foreignNet": -28,
+      "trustNet": 120
+    },
+    "2636": {
+      "foreignNet": 88,
+      "trustNet": 0
+    },
+    "2020": {
+      "foreignNet": 93,
+      "trustNet": 0
+    },
+    "1563": {
+      "foreignNet": 102,
+      "trustNet": 0
+    },
+    "4771": {
+      "foreignNet": 89,
+      "trustNet": 0
+    },
+    "5471": {
+      "foreignNet": 94,
+      "trustNet": 0
+    },
+    "7710": {
+      "foreignNet": 92,
+      "trustNet": 0
+    },
+    "2351": {
+      "foreignNet": 92,
+      "trustNet": 1
+    },
+    "3209": {
+      "foreignNet": 74,
+      "trustNet": 0
+    },
+    "3305": {
+      "foreignNet": 40,
+      "trustNet": 0
+    },
+    "4764": {
+      "foreignNet": 90,
+      "trustNet": 0
+    },
+    "1232": {
+      "foreignNet": 92,
+      "trustNet": 0
+    },
+    "1410": {
+      "foreignNet": 92,
+      "trustNet": 0
+    },
+    "1904": {
+      "foreignNet": 80,
+      "trustNet": 0
+    },
+    "6869": {
+      "foreignNet": 92,
+      "trustNet": 0
+    },
+    "1524": {
+      "foreignNet": 92,
+      "trustNet": 0
+    },
+    "6412": {
+      "foreignNet": 198,
+      "trustNet": -110
+    },
+    "2419": {
+      "foreignNet": 86,
+      "trustNet": 0
+    },
+    "6477": {
+      "foreignNet": 89,
+      "trustNet": 0
+    },
+    "3406": {
+      "foreignNet": 129,
+      "trustNet": 0
+    },
+    "2913": {
+      "foreignNet": 90,
+      "trustNet": 0
+    },
+    "4164": {
+      "foreignNet": 88,
+      "trustNet": 0
+    },
+    "6589": {
+      "foreignNet": 75,
+      "trustNet": 0
+    },
+    "7765": {
+      "foreignNet": 84,
+      "trustNet": 0
+    },
+    "4956": {
+      "foreignNet": 85,
+      "trustNet": 0
+    },
+    "6592": {
+      "foreignNet": 75,
+      "trustNet": 0
+    },
+    "2425": {
+      "foreignNet": 84,
+      "trustNet": 0
+    },
+    "7867": {
+      "foreignNet": 107,
+      "trustNet": 0
+    },
+    "2375": {
+      "foreignNet": 80,
+      "trustNet": 0
+    },
+    "2404": {
+      "foreignNet": 74,
+      "trustNet": 1
+    },
+    "2023": {
+      "foreignNet": 77,
+      "trustNet": 0
+    },
+    "3413": {
+      "foreignNet": 74,
+      "trustNet": 6
+    },
+    "2836": {
+      "foreignNet": 58,
+      "trustNet": 0
+    },
+    "2605": {
+      "foreignNet": 11,
+      "trustNet": -2
+    },
+    "3025": {
+      "foreignNet": 83,
+      "trustNet": 0
+    },
+    "2536": {
+      "foreignNet": 78,
+      "trustNet": 0
+    },
+    "5258": {
+      "foreignNet": 81,
+      "trustNet": 0
+    },
+    "1608": {
+      "foreignNet": 83,
+      "trustNet": -2
+    },
+    "1514": {
+      "foreignNet": 79,
+      "trustNet": -2
+    },
+    "8464": {
+      "foreignNet": 81,
+      "trustNet": 0
+    },
+    "1515": {
+      "foreignNet": 75,
+      "trustNet": 0
+    },
+    "3416": {
+      "foreignNet": 71,
+      "trustNet": 0
+    },
+    "3050": {
+      "foreignNet": 37,
+      "trustNet": 0
+    },
+    "8249": {
+      "foreignNet": 74,
+      "trustNet": 0
+    },
+    "2461": {
+      "foreignNet": 52,
+      "trustNet": 0
+    },
+    "4949": {
+      "foreignNet": 71,
+      "trustNet": 0
+    },
+    "3346": {
+      "foreignNet": 70,
+      "trustNet": 0
+    },
+    "9802": {
+      "foreignNet": 70,
+      "trustNet": 0
+    },
+    "8473": {
+      "foreignNet": 69,
+      "trustNet": 0
+    },
+    "3704": {
+      "foreignNet": -110,
+      "trustNet": 3
+    },
+    "6235": {
+      "foreignNet": 69,
+      "trustNet": 0
+    },
+    "6782": {
+      "foreignNet": 83,
+      "trustNet": 2
+    },
+    "3060": {
+      "foreignNet": 59,
+      "trustNet": 0
+    },
+    "1447": {
+      "foreignNet": 68,
+      "trustNet": 0
+    },
+    "8222": {
+      "foreignNet": 66,
+      "trustNet": 0
+    },
+    "2397": {
+      "foreignNet": 62,
+      "trustNet": 0
+    },
+    "2485": {
+      "foreignNet": 41,
+      "trustNet": 0
+    },
+    "2630": {
+      "foreignNet": 54,
+      "trustNet": 0
+    },
+    "6277": {
+      "foreignNet": 65,
+      "trustNet": -1
+    },
+    "2495": {
+      "foreignNet": 6,
+      "trustNet": 72
+    },
+    "3515": {
+      "foreignNet": 64,
+      "trustNet": 0
+    },
+    "3030": {
+      "foreignNet": 54,
+      "trustNet": 1
+    },
+    "1529": {
+      "foreignNet": 63,
+      "trustNet": 0
+    },
+    "6166": {
+      "foreignNet": 93,
+      "trustNet": 0
+    },
+    "2707": {
+      "foreignNet": 62,
+      "trustNet": 0
+    },
+    "2493": {
+      "foreignNet": 59,
+      "trustNet": -1
+    },
+    "3716": {
+      "foreignNet": 63,
+      "trustNet": 0
+    },
+    "6414": {
+      "foreignNet": 99,
+      "trustNet": -49
+    },
+    "2362": {
+      "foreignNet": 65,
+      "trustNet": 0
+    },
+    "1611": {
+      "foreignNet": 62,
+      "trustNet": 0
+    },
+    "2851": {
+      "foreignNet": 69,
+      "trustNet": 14
+    },
+    "6215": {
+      "foreignNet": 59,
+      "trustNet": 0
+    },
+    "2427": {
+      "foreignNet": 63,
+      "trustNet": 0
+    },
+    "1809": {
+      "foreignNet": 59,
+      "trustNet": 0
+    },
+    "1590": {
+      "foreignNet": 59,
+      "trustNet": 0
+    },
+    "8081": {
+      "foreignNet": 62,
+      "trustNet": -4
+    },
+    "6189": {
+      "foreignNet": 48,
+      "trustNet": 0
+    },
+    "8104": {
+      "foreignNet": 58,
+      "trustNet": 0
+    },
+    "8105": {
+      "foreignNet": 62,
+      "trustNet": 0
+    },
+    "3031": {
+      "foreignNet": 60,
+      "trustNet": 0
+    },
+    "6176": {
+      "foreignNet": 51,
+      "trustNet": 0
+    },
+    "2753": {
+      "foreignNet": 58,
+      "trustNet": 0
+    },
+    "8476": {
+      "foreignNet": 58,
+      "trustNet": 0
+    },
+    "6715": {
+      "foreignNet": -56,
+      "trustNet": 114
+    },
+    "6243": {
+      "foreignNet": 56,
+      "trustNet": 0
+    },
+    "3015": {
+      "foreignNet": 48,
+      "trustNet": 9
+    },
+    "3032": {
+      "foreignNet": 55,
+      "trustNet": 0
+    },
+    "2458": {
+      "foreignNet": -113,
+      "trustNet": 164
+    },
+    "3004": {
+      "foreignNet": 56,
+      "trustNet": 0
+    },
+    "8114": {
+      "foreignNet": 43,
+      "trustNet": 0
+    },
+    "1517": {
+      "foreignNet": 55,
+      "trustNet": 0
+    },
+    "2601": {
+      "foreignNet": 56,
+      "trustNet": 0
+    },
+    "2392": {
+      "foreignNet": 54,
+      "trustNet": 0
+    },
+    "2530": {
+      "foreignNet": 59,
+      "trustNet": -3
+    },
+    "1321": {
+      "foreignNet": 55,
+      "trustNet": 0
+    },
+    "2546": {
+      "foreignNet": 53,
+      "trustNet": 0
+    },
+    "3550": {
+      "foreignNet": 54,
+      "trustNet": 0
+    },
+    "6117": {
+      "foreignNet": -85,
+      "trustNet": 138
+    },
+    "6165": {
+      "foreignNet": 53,
+      "trustNet": 0
+    },
+    "1325": {
+      "foreignNet": 50,
+      "trustNet": 0
+    },
+    "7711": {
+      "foreignNet": 58,
+      "trustNet": 0
+    },
+    "5531": {
+      "foreignNet": 50,
+      "trustNet": 0
+    },
+    "1227": {
+      "foreignNet": 52,
+      "trustNet": 0
+    },
+    "1615": {
+      "foreignNet": 49,
+      "trustNet": 0
+    },
+    "4720": {
+      "foreignNet": 48,
+      "trustNet": 0
+    },
+    "1597": {
+      "foreignNet": 52,
+      "trustNet": 0
+    },
+    "3338": {
+      "foreignNet": 48,
+      "trustNet": 0
+    },
+    "7855": {
+      "foreignNet": 48,
+      "trustNet": 0
+    },
+    "6861": {
+      "foreignNet": 49,
+      "trustNet": 0
+    },
+    "3040": {
+      "foreignNet": 47,
+      "trustNet": 0
+    },
+    "3504": {
+      "foreignNet": 46,
+      "trustNet": 0
+    },
+    "7780": {
+      "foreignNet": 48,
+      "trustNet": 0
+    },
+    "8374": {
+      "foreignNet": 48,
+      "trustNet": 0
+    },
+    "4441": {
+      "foreignNet": 45,
+      "trustNet": 0
+    },
+    "6491": {
+      "foreignNet": 32,
+      "trustNet": 10
+    },
+    "4106": {
+      "foreignNet": 47,
+      "trustNet": 0
+    },
+    "3046": {
+      "foreignNet": 36,
+      "trustNet": 0
+    },
+    "3705": {
+      "foreignNet": 41,
+      "trustNet": 0
+    },
+    "3094": {
+      "foreignNet": 44,
+      "trustNet": 0
+    },
+    "2420": {
+      "foreignNet": 31,
+      "trustNet": 0
+    },
+    "5007": {
+      "foreignNet": 44,
+      "trustNet": 0
+    },
+    "2442": {
+      "foreignNet": 43,
+      "trustNet": 0
+    },
+    "2233": {
+      "foreignNet": 41,
+      "trustNet": 0
+    },
+    "7721": {
+      "foreignNet": 41,
+      "trustNet": 0
+    },
+    "2017": {
+      "foreignNet": 43,
+      "trustNet": 0
+    },
+    "1437": {
+      "foreignNet": 39,
+      "trustNet": 0
+    },
+    "8163": {
+      "foreignNet": 22,
+      "trustNet": 0
+    },
+    "6192": {
+      "foreignNet": 41,
+      "trustNet": 0
+    },
+    "6719": {
+      "foreignNet": 35,
+      "trustNet": 0
+    },
+    "4934": {
+      "foreignNet": 42,
+      "trustNet": 0
+    },
+    "3591": {
+      "foreignNet": 31,
+      "trustNet": 0
+    },
+    "6525": {
+      "foreignNet": 38,
+      "trustNet": 0
+    },
+    "1440": {
+      "foreignNet": 47,
+      "trustNet": 0
+    },
+    "7740": {
+      "foreignNet": 39,
+      "trustNet": 0
+    },
+    "3437": {
+      "foreignNet": 39,
+      "trustNet": 0
+    },
+    "3645": {
+      "foreignNet": 40,
+      "trustNet": 0
+    },
+    "9917": {
+      "foreignNet": 28,
+      "trustNet": 0
+    },
+    "1568": {
+      "foreignNet": 39,
+      "trustNet": 0
+    },
+    "2049": {
+      "foreignNet": -558,
+      "trustNet": 500
+    },
+    "1616": {
+      "foreignNet": 36,
+      "trustNet": 0
+    },
+    "4968": {
+      "foreignNet": 33,
+      "trustNet": 0
+    },
+    "4571": {
+      "foreignNet": 37,
+      "trustNet": 0
+    },
+    "6605": {
+      "foreignNet": 41,
+      "trustNet": 0
+    },
+    "8011": {
+      "foreignNet": 38,
+      "trustNet": 0
+    },
+    "8466": {
+      "foreignNet": 37,
+      "trustNet": 0
+    },
+    "3296": {
+      "foreignNet": 36,
+      "trustNet": 0
+    },
+    "1582": {
+      "foreignNet": 34,
+      "trustNet": 0
+    },
+    "6658": {
+      "foreignNet": 36,
+      "trustNet": 0
+    },
+    "2852": {
+      "foreignNet": 36,
+      "trustNet": 0
+    },
+    "2029": {
+      "foreignNet": 36,
+      "trustNet": 0
+    },
+    "4766": {
+      "foreignNet": 39,
+      "trustNet": 0
+    },
+    "4562": {
+      "foreignNet": 38,
+      "trustNet": 0
+    },
+    "2025": {
+      "foreignNet": 36,
+      "trustNet": 0
+    },
+    "2608": {
+      "foreignNet": 37,
+      "trustNet": 0
+    },
+    "2228": {
+      "foreignNet": 35,
+      "trustNet": 0
+    },
+    "5284": {
+      "foreignNet": 28,
+      "trustNet": 0
+    },
+    "4976": {
+      "foreignNet": 35,
+      "trustNet": 0
+    },
+    "3229": {
+      "foreignNet": 33,
+      "trustNet": 0
+    },
+    "6890": {
+      "foreignNet": 25,
+      "trustNet": 0
+    },
+    "2545": {
+      "foreignNet": 33,
+      "trustNet": 0
+    },
+    "6591": {
+      "foreignNet": 34,
+      "trustNet": 0
+    },
+    "6155": {
+      "foreignNet": 34,
+      "trustNet": 0
+    },
+    "1442": {
+      "foreignNet": 28,
+      "trustNet": 0
+    },
+    "2364": {
+      "foreignNet": 33,
+      "trustNet": 0
+    },
+    "2393": {
+      "foreignNet": 139,
+      "trustNet": -122
+    },
+    "1736": {
+      "foreignNet": 32,
+      "trustNet": 0
+    },
+    "1702": {
+      "foreignNet": 31,
+      "trustNet": 0
+    },
+    "2231": {
+      "foreignNet": 31,
+      "trustNet": 0
+    },
+    "1786": {
+      "foreignNet": 28,
+      "trustNet": 0
+    },
+    "1217": {
+      "foreignNet": 31,
+      "trustNet": 0
+    },
+    "3622": {
+      "foreignNet": 28,
+      "trustNet": 0
+    },
+    "2428": {
+      "foreignNet": 28,
+      "trustNet": 0
+    },
+    "9924": {
+      "foreignNet": 29,
+      "trustNet": 0
+    },
+    "7821": {
+      "foreignNet": 29,
+      "trustNet": 0
+    },
+    "8462": {
+      "foreignNet": 28,
+      "trustNet": 0
+    },
+    "3311": {
+      "foreignNet": 26,
+      "trustNet": 0
+    },
+    "3528": {
+      "foreignNet": 26,
+      "trustNet": 0
+    },
+    "3028": {
+      "foreignNet": 25,
+      "trustNet": 0
+    },
+    "3027": {
+      "foreignNet": 28,
+      "trustNet": 0
+    },
+    "6668": {
+      "foreignNet": 27,
+      "trustNet": 0
+    },
+    "2211": {
+      "foreignNet": 19,
+      "trustNet": 0
+    },
+    "2539": {
+      "foreignNet": 21,
+      "trustNet": -2
+    },
+    "2832": {
+      "foreignNet": 26,
+      "trustNet": 0
+    },
+    "2429": {
+      "foreignNet": 26,
+      "trustNet": 0
+    },
+    "6947": {
+      "foreignNet": 26,
+      "trustNet": 0
+    },
+    "4912": {
+      "foreignNet": 26,
+      "trustNet": 0
+    },
+    "1449": {
+      "foreignNet": 26,
+      "trustNet": 0
+    },
+    "4755": {
+      "foreignNet": 14,
+      "trustNet": 5
+    },
+    "6550": {
+      "foreignNet": 28,
+      "trustNet": 0
+    },
+    "4770": {
+      "foreignNet": 20,
+      "trustNet": 0
+    },
+    "5234": {
+      "foreignNet": 24,
+      "trustNet": 0
+    },
+    "4536": {
+      "foreignNet": 24,
+      "trustNet": 0
+    },
+    "3588": {
+      "foreignNet": 25,
+      "trustNet": 0
+    },
+    "2701": {
+      "foreignNet": 21,
+      "trustNet": 0
+    },
+    "1526": {
+      "foreignNet": 27,
+      "trustNet": 0
+    },
+    "8404": {
+      "foreignNet": 27,
+      "trustNet": 0
+    },
+    "1337": {
+      "foreignNet": 23,
+      "trustNet": 0
+    },
+    "8341": {
+      "foreignNet": 23,
+      "trustNet": 0
+    },
+    "4155": {
+      "foreignNet": 10,
+      "trustNet": 0
+    },
+    "1454": {
+      "foreignNet": 22,
+      "trustNet": 0
+    },
+    "1527": {
+      "foreignNet": 23,
+      "trustNet": 0
+    },
+    "2247": {
+      "foreignNet": 18,
+      "trustNet": 0
+    },
+    "2482": {
+      "foreignNet": 23,
+      "trustNet": 0
+    },
+    "3532": {
+      "foreignNet": 458,
+      "trustNet": -481
+    },
+    "8162": {
+      "foreignNet": 26,
+      "trustNet": 0
+    },
+    "8438": {
+      "foreignNet": 22,
+      "trustNet": 0
+    },
+    "5236": {
+      "foreignNet": 21,
+      "trustNet": 0
+    },
+    "2108": {
+      "foreignNet": 23,
+      "trustNet": 0
+    },
+    "6768": {
+      "foreignNet": 21,
+      "trustNet": 0
+    },
+    "0061": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "6706": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "2069": {
+      "foreignNet": 20,
+      "trustNet": 0
+    },
+    "6909": {
+      "foreignNet": 19,
+      "trustNet": 0
+    },
+    "6024": {
+      "foreignNet": 21,
+      "trustNet": 0
+    },
+    "2460": {
+      "foreignNet": 12,
+      "trustNet": 0
+    },
+    "1735": {
+      "foreignNet": 21,
+      "trustNet": 0
+    },
+    "3533": {
+      "foreignNet": -30,
+      "trustNet": 51
+    },
+    "3092": {
+      "foreignNet": 20,
+      "trustNet": 0
+    },
+    "1713": {
+      "foreignNet": 22,
+      "trustNet": 0
+    },
+    "7795": {
+      "foreignNet": 36,
+      "trustNet": -3
+    },
+    "6937": {
+      "foreignNet": 17,
+      "trustNet": 0
+    },
+    "2414": {
+      "foreignNet": 45,
+      "trustNet": 0
+    },
+    "4736": {
+      "foreignNet": 19,
+      "trustNet": 0
+    },
+    "1587": {
+      "foreignNet": 19,
+      "trustNet": 0
+    },
+    "2816": {
+      "foreignNet": 7,
+      "trustNet": 0
+    },
+    "4739": {
+      "foreignNet": 17,
+      "trustNet": 0
+    },
+    "4583": {
+      "foreignNet": 19,
+      "trustNet": 0
+    },
+    "9955": {
+      "foreignNet": 18,
+      "trustNet": 0
+    },
+    "2607": {
+      "foreignNet": 16,
+      "trustNet": 0
+    },
+    "5538": {
+      "foreignNet": 19,
+      "trustNet": 0
+    },
+    "9921": {
+      "foreignNet": 17,
+      "trustNet": 0
+    },
+    "7730": {
+      "foreignNet": 19,
+      "trustNet": 0
+    },
+    "6838": {
+      "foreignNet": 17,
+      "trustNet": 0
+    },
+    "1734": {
+      "foreignNet": 17,
+      "trustNet": 0
+    },
+    "6585": {
+      "foreignNet": 16,
+      "trustNet": 0
+    },
+    "1201": {
+      "foreignNet": 18,
+      "trustNet": 0
+    },
+    "2348": {
+      "foreignNet": 13,
+      "trustNet": 0
+    },
+    "2706": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "3669": {
+      "foreignNet": 9,
+      "trustNet": 0
+    },
+    "6790": {
+      "foreignNet": 17,
+      "trustNet": 0
+    },
+    "4108": {
+      "foreignNet": 13,
+      "trustNet": 0
+    },
+    "1707": {
+      "foreignNet": 14,
+      "trustNet": 0
+    },
+    "2059": {
+      "foreignNet": 24,
+      "trustNet": -13
+    },
+    "4555": {
+      "foreignNet": 16,
+      "trustNet": 0
+    },
+    "8072": {
+      "foreignNet": 10,
+      "trustNet": 0
+    },
+    "1219": {
+      "foreignNet": 15,
+      "trustNet": 0
+    },
+    "7610": {
+      "foreignNet": 15,
+      "trustNet": 0
+    },
+    "3041": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "6862": {
+      "foreignNet": 14,
+      "trustNet": 0
+    },
+    "4952": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "3530": {
+      "foreignNet": 14,
+      "trustNet": 0
+    },
+    "5288": {
+      "foreignNet": 3,
+      "trustNet": 10
+    },
+    "9930": {
+      "foreignNet": 13,
+      "trustNet": 0
+    },
+    "2534": {
+      "foreignNet": 14,
+      "trustNet": 0
+    },
+    "1340": {
+      "foreignNet": 13,
+      "trustNet": 0
+    },
+    "2440": {
+      "foreignNet": 15,
+      "trustNet": 0
+    },
+    "6558": {
+      "foreignNet": 12,
+      "trustNet": 0
+    },
+    "6216": {
+      "foreignNet": 13,
+      "trustNet": 0
+    },
+    "5706": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "5519": {
+      "foreignNet": 16,
+      "trustNet": 0
+    },
+    "1731": {
+      "foreignNet": 14,
+      "trustNet": 0
+    },
+    "2483": {
+      "foreignNet": 11,
+      "trustNet": 0
+    },
+    "6405": {
+      "foreignNet": 12,
+      "trustNet": 0
+    },
+    "5484": {
+      "foreignNet": 12,
+      "trustNet": 0
+    },
+    "3679": {
+      "foreignNet": 10,
+      "trustNet": 0
+    },
+    "5225": {
+      "foreignNet": 11,
+      "trustNet": 0
+    },
+    "2107": {
+      "foreignNet": 12,
+      "trustNet": 0
+    },
+    "8131": {
+      "foreignNet": 9,
+      "trustNet": 0
+    },
+    "6854": {
+      "foreignNet": 16,
+      "trustNet": 0
+    },
+    "4104": {
+      "foreignNet": 12,
+      "trustNet": 0
+    },
+    "3057": {
+      "foreignNet": 15,
+      "trustNet": 0
+    },
+    "8429": {
+      "foreignNet": 11,
+      "trustNet": 0
+    },
+    "4935": {
+      "foreignNet": 9,
+      "trustNet": 0
+    },
+    "4148": {
+      "foreignNet": 10,
+      "trustNet": 0
+    },
+    "1805": {
+      "foreignNet": 10,
+      "trustNet": 0
+    },
+    "3607": {
+      "foreignNet": 11,
+      "trustNet": 0
+    },
+    "2923": {
+      "foreignNet": -16,
+      "trustNet": 0
+    },
+    "1231": {
+      "foreignNet": 6,
+      "trustNet": 0
+    },
+    "6438": {
+      "foreignNet": 11,
+      "trustNet": 0
+    },
+    "1712": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "5306": {
+      "foreignNet": 11,
+      "trustNet": 0
+    },
+    "6541": {
+      "foreignNet": 10,
+      "trustNet": 0
+    },
+    "1558": {
+      "foreignNet": 9,
+      "trustNet": 0
+    },
+    "1445": {
+      "foreignNet": 7,
+      "trustNet": 0
+    },
+    "3021": {
+      "foreignNet": 12,
+      "trustNet": 0
+    },
+    "2613": {
+      "foreignNet": 10,
+      "trustNet": 0
+    },
+    "1342": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "2474": {
+      "foreignNet": -279,
+      "trustNet": 317
+    },
+    "2535": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "9927": {
+      "foreignNet": 5,
+      "trustNet": 0
+    },
+    "2204": {
+      "foreignNet": 10,
+      "trustNet": 0
+    },
+    "1256": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "8478": {
+      "foreignNet": 9,
+      "trustNet": 0
+    },
+    "6914": {
+      "foreignNet": 5,
+      "trustNet": 0
+    },
+    "6136": {
+      "foreignNet": 9,
+      "trustNet": 0
+    },
+    "6906": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "3138": {
+      "foreignNet": 9,
+      "trustNet": 0
+    },
+    "7749": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "5515": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "4552": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "6792": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "8045": {
+      "foreignNet": 9,
+      "trustNet": 0
+    },
+    "3150": {
+      "foreignNet": 9,
+      "trustNet": 0
+    },
+    "6177": {
+      "foreignNet": -11,
+      "trustNet": 0
+    },
+    "2615": {
+      "foreignNet": 18,
+      "trustNet": -34
+    },
+    "4566": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "1537": {
+      "foreignNet": 7,
+      "trustNet": 0
+    },
+    "5222": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "2423": {
+      "foreignNet": 5,
+      "trustNet": 0
+    },
+    "2509": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "1540": {
+      "foreignNet": 4,
+      "trustNet": 0
+    },
+    "4133": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "4942": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "5292": {
+      "foreignNet": 10,
+      "trustNet": 0
+    },
+    "1762": {
+      "foreignNet": 7,
+      "trustNet": 0
+    },
+    "2373": {
+      "foreignNet": 6,
+      "trustNet": 0
+    },
+    "1752": {
+      "foreignNet": 6,
+      "trustNet": 0
+    },
+    "2524": {
+      "foreignNet": 4,
+      "trustNet": 0
+    },
+    "3501": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "4119": {
+      "foreignNet": 6,
+      "trustNet": 0
+    },
+    "6225": {
+      "foreignNet": 6,
+      "trustNet": 0
+    },
+    "8908": {
+      "foreignNet": 6,
+      "trustNet": 0
+    },
+    "1531": {
+      "foreignNet": 6,
+      "trustNet": 0
+    },
+    "2022": {
+      "foreignNet": 5,
+      "trustNet": 0
+    },
+    "2345": {
+      "foreignNet": -84,
+      "trustNet": -8
+    },
+    "7823": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "2038": {
+      "foreignNet": 6,
+      "trustNet": 0
+    },
+    "4414": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "1235": {
+      "foreignNet": 5,
+      "trustNet": 0
+    },
+    "2450": {
+      "foreignNet": 5,
+      "trustNet": 0
+    },
+    "9931": {
+      "foreignNet": 6,
+      "trustNet": 0
+    },
+    "6645": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "6698": {
+      "foreignNet": 5,
+      "trustNet": 0
+    },
+    "4737": {
+      "foreignNet": 5,
+      "trustNet": 0
+    },
+    "7822": {
+      "foreignNet": 4,
+      "trustNet": 0
+    },
+    "6695": {
+      "foreignNet": 4,
+      "trustNet": 0
+    },
+    "4137": {
+      "foreignNet": 4,
+      "trustNet": 0
+    },
+    "3708": {
+      "foreignNet": 5,
+      "trustNet": -1
+    },
+    "1737": {
+      "foreignNet": 5,
+      "trustNet": 0
+    },
+    "2243": {
+      "foreignNet": 4,
+      "trustNet": 0
+    },
+    "2237": {
+      "foreignNet": 9,
+      "trustNet": 0
+    },
+    "1817": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "6183": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "9937": {
+      "foreignNet": 4,
+      "trustNet": 0
+    },
+    "8481": {
+      "foreignNet": 4,
+      "trustNet": 0
+    },
+    "5907": {
+      "foreignNet": 5,
+      "trustNet": 0
+    },
+    "4572": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "4545": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "1463": {
+      "foreignNet": 4,
+      "trustNet": 0
+    },
+    "1614": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "2731": {
+      "foreignNet": 7,
+      "trustNet": 0
+    },
+    "1806": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "6224": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "3257": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "1443": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "6230": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "6863": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "9946": {
+      "foreignNet": 8,
+      "trustNet": 0
+    },
+    "4439": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "1903": {
+      "foreignNet": 4,
+      "trustNet": 0
+    },
+    "1733": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "1530": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "1533": {
+      "foreignNet": 4,
+      "trustNet": 0
+    },
+    "1225": {
+      "foreignNet": 4,
+      "trustNet": 0
+    },
+    "2748": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "1617": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "1612": {
+      "foreignNet": -9,
+      "trustNet": 0
+    },
+    "9942": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "6573": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "8463": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "8940": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "9902": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "6969": {
+      "foreignNet": 12,
+      "trustNet": 0
+    },
+    "6885": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "5546": {
+      "foreignNet": 5,
+      "trustNet": 0
+    },
+    "4569": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "1474": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "1338": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "2028": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "2024": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "2642": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "2433": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "2901": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "1470": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "4930": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "2906": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "4540": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "2314": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "4590": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "7722": {
+      "foreignNet": -1,
+      "trustNet": 2
+    },
+    "7732": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "9926": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "2415": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "6887": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "6916": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "6799": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "6552": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "4581": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "2239": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "1339": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "1423": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "1535": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "3164": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "2434": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "2722": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "5906": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "6771": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "1323": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "1618": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "4722": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "5533": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "6205": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "3583": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "1725": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "4585": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "1721": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "2438": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "2250": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "1603": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "1435": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "1441": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "1233": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "1203": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "1776": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "2109": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "3557": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "3494": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "3447": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "3308": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "3011": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "5607": {
+      "foreignNet": -19,
+      "trustNet": 0
+    },
+    "6201": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "6534": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "6464": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "6796": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "8488": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "7803": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "8499": {
+      "foreignNet": 24,
+      "trustNet": -22
+    },
+    "2897": {
+      "foreignNet": -45,
+      "trustNet": 0
+    },
+    "4967": {
+      "foreignNet": -14,
+      "trustNet": 1
+    },
+    "6625": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "2432": {
+      "foreignNet": 3,
+      "trustNet": 0
+    },
+    "1341": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "1730": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "3266": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "1516": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "1220": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "1324": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "1468": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "2904": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "2939": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "3321": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "3593": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "2616": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "4557": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "4440": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "8467": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "8482": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "9928": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "7835": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "7791": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "7705": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "6923": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "6835": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "6641": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "6671": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "3018": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "2102": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "1623": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "1417": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "6831": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "8996": {
+      "foreignNet": -41,
+      "trustNet": 0
+    },
+    "9905": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "7786": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "6988": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "6934": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "6754": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "6283": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "1438": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "1452": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "1108": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "1583": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "2114": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "1906": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "2712": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "3686": {
+      "foreignNet": 6,
+      "trustNet": 0
+    },
+    "3043": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "6582": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "6952": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "4588": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "9929": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "6753": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "5285": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "4994": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "8271": {
+      "foreignNet": -2,
+      "trustNet": -2
+    },
+    "0057": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "2034": {
+      "foreignNet": -8,
+      "trustNet": 0
+    },
+    "2012": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "2008": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "1453": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "1466": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "1432": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "3168": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "8411": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "6936": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "8442": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "6794": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "5215": {
+      "foreignNet": -8,
+      "trustNet": 0
+    },
+    "1413": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "2705": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "5283": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "7631": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "1726": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "3130": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "7689": {
+      "foreignNet": 6,
+      "trustNet": 0
+    },
+    "6272": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "9943": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "8201": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "6281": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "2227": {
+      "foreignNet": -3,
+      "trustNet": 0
+    },
+    "2945": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "2496": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "3003": {
+      "foreignNet": -9,
+      "trustNet": 0
+    },
+    "3023": {
+      "foreignNet": -38,
+      "trustNet": -6
+    },
+    "1110": {
+      "foreignNet": 0,
+      "trustNet": 0
+    },
+    "2515": {
+      "foreignNet": -69,
+      "trustNet": 0
+    },
+    "5244": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "4560": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "6924": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "3652": {
+      "foreignNet": -12,
+      "trustNet": 0
+    },
+    "2236": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "2115": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "1783": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "1539": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "1456": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "1439": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "6902": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "1760": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "2611": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "2354": {
+      "foreignNet": -6,
+      "trustNet": -6
+    },
+    "6133": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "0051": {
+      "foreignNet": -1,
+      "trustNet": 0
+    },
+    "2013": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "1475": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "6115": {
+      "foreignNet": 2,
+      "trustNet": 0
+    },
+    "6918": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "6776": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "6666": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "9944": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "2007": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "6606": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "2106": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "2491": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "2062": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "9908": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "3002": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "6409": {
+      "foreignNet": -4,
+      "trustNet": -1
+    },
+    "6128": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "6598": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "6908": {
+      "foreignNet": -4,
+      "trustNet": 0
+    },
+    "7736": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "4195": {
+      "foreignNet": -2,
+      "trustNet": 0
+    },
+    "2910": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "2506": {
+      "foreignNet": -6,
+      "trustNet": 0
+    },
+    "1626": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "2349": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "2762": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "2015": {
+      "foreignNet": 17,
+      "trustNet": -40
+    },
+    "6451": {
+      "foreignNet": -23,
+      "trustNet": 0
+    },
+    "6657": {
+      "foreignNet": -8,
+      "trustNet": 0
+    },
+    "9918": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "9906": {
+      "foreignNet": -9,
+      "trustNet": 0
+    },
+    "4178": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "2248": {
+      "foreignNet": -8,
+      "trustNet": 0
+    },
+    "2739": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "2505": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "1525": {
+      "foreignNet": -10,
+      "trustNet": 0
+    },
+    "4582": {
+      "foreignNet": -5,
+      "trustNet": 0
+    },
+    "6581": {
+      "foreignNet": -9,
+      "trustNet": 0
+    },
+    "9912": {
+      "foreignNet": -10,
+      "trustNet": 0
+    },
+    "3135": {
+      "foreignNet": -15,
+      "trustNet": 0
+    },
+    "1512": {
+      "foreignNet": -10,
+      "trustNet": 0
+    },
+    "1419": {
+      "foreignNet": -11,
+      "trustNet": 0
+    },
+    "1236": {
+      "foreignNet": -18,
+      "trustNet": 0
+    },
+    "9103": {
+      "foreignNet": -9,
+      "trustNet": 0
+    },
+    "6722": {
+      "foreignNet": -9,
+      "trustNet": 0
+    },
+    "5525": {
+      "foreignNet": -10,
+      "trustNet": 0
+    },
+    "6958": {
+      "foreignNet": -11,
+      "trustNet": 0
+    },
+    "1604": {
+      "foreignNet": -9,
+      "trustNet": 0
+    },
+    "2612": {
+      "foreignNet": -13,
+      "trustNet": 0
+    },
+    "6931": {
+      "foreignNet": -10,
+      "trustNet": 0
+    },
+    "5243": {
+      "foreignNet": -11,
+      "trustNet": 0
+    },
+    "6515": {
+      "foreignNet": -72,
+      "trustNet": 61
+    },
+    "2467": {
+      "foreignNet": -32,
+      "trustNet": 0
+    },
+    "7760": {
+      "foreignNet": -11,
+      "trustNet": 0
+    },
+    "1315": {
+      "foreignNet": -11,
+      "trustNet": 0
+    },
+    "8487": {
+      "foreignNet": -7,
+      "trustNet": 0
+    },
+    "6951": {
+      "foreignNet": -17,
+      "trustNet": 0
+    },
+    "4426": {
+      "foreignNet": -12,
+      "trustNet": 0
+    },
+    "2430": {
+      "foreignNet": -12,
+      "trustNet": 0
+    },
+    "2929": {
+      "foreignNet": -16,
+      "trustNet": 0
+    },
+    "1467": {
+      "foreignNet": -15,
+      "trustNet": 0
+    },
+    "4807": {
+      "foreignNet": -9,
+      "trustNet": 0
+    },
+    "7818": {
+      "foreignNet": -13,
+      "trustNet": 0
+    },
+    "6743": {
+      "foreignNet": -24,
+      "trustNet": 0
+    },
+    "9941": {
+      "foreignNet": -36,
+      "trustNet": 0
+    },
+    "2617": {
+      "foreignNet": -14,
+      "trustNet": 0
+    },
+    "1436": {
+      "foreignNet": -16,
+      "trustNet": 0
+    },
+    "1234": {
+      "foreignNet": -20,
+      "trustNet": 0
+    },
+    "6184": {
+      "foreignNet": -16,
+      "trustNet": 0
+    },
+    "2488": {
+      "foreignNet": -16,
+      "trustNet": 0
+    },
+    "6944": {
+      "foreignNet": -24,
+      "trustNet": 0
+    },
+    "9136": {
+      "foreignNet": -17,
+      "trustNet": 0
+    },
+    "1460": {
+      "foreignNet": -15,
+      "trustNet": 0
+    },
+    "4438": {
+      "foreignNet": -19,
+      "trustNet": 0
+    },
+    "9935": {
+      "foreignNet": -18,
+      "trustNet": 0
+    },
+    "2421": {
+      "foreignNet": -18,
+      "trustNet": -3
+    },
+    "2207": {
+      "foreignNet": -16,
+      "trustNet": -3
+    },
+    "6830": {
+      "foreignNet": -27,
+      "trustNet": 0
+    },
+    "6873": {
+      "foreignNet": -17,
+      "trustNet": -1
+    },
+    "1521": {
+      "foreignNet": -19,
+      "trustNet": 0
+    },
+    "2390": {
+      "foreignNet": -26,
+      "trustNet": 0
+    },
+    "3419": {
+      "foreignNet": -16,
+      "trustNet": 0
+    },
+    "6928": {
+      "foreignNet": -18,
+      "trustNet": 0
+    },
+    "1451": {
+      "foreignNet": -19,
+      "trustNet": 0
+    },
+    "1446": {
+      "foreignNet": -19,
+      "trustNet": 0
+    },
+    "2477": {
+      "foreignNet": -15,
+      "trustNet": 0
+    },
+    "3038": {
+      "foreignNet": -19,
+      "trustNet": 0
+    },
+    "1471": {
+      "foreignNet": -20,
+      "trustNet": 0
+    },
+    "3054": {
+      "foreignNet": -20,
+      "trustNet": 0
+    },
+    "6504": {
+      "foreignNet": -21,
+      "trustNet": 0
+    },
+    "4904": {
+      "foreignNet": -313,
+      "trustNet": 239
+    },
+    "4169": {
+      "foreignNet": -23,
+      "trustNet": 0
+    },
+    "2380": {
+      "foreignNet": -22,
+      "trustNet": 0
+    },
+    "1598": {
+      "foreignNet": -21,
+      "trustNet": 0
+    },
+    "3576": {
+      "foreignNet": 71,
+      "trustNet": 0
+    },
+    "1506": {
+      "foreignNet": -24,
+      "trustNet": 0
+    },
+    "1434": {
+      "foreignNet": -40,
+      "trustNet": 0
+    },
+    "3058": {
+      "foreignNet": -24,
+      "trustNet": 0
+    },
+    "7812": {
+      "foreignNet": -25,
+      "trustNet": 0
+    },
+    "1709": {
+      "foreignNet": -29,
+      "trustNet": 0
+    },
+    "1103": {
+      "foreignNet": -26,
+      "trustNet": 0
+    },
+    "2103": {
+      "foreignNet": -4,
+      "trustNet": -2
+    },
+    "7769": {
+      "foreignNet": -8,
+      "trustNet": -1
+    },
+    "2838": {
+      "foreignNet": -30,
+      "trustNet": 0
+    },
+    "6214": {
+      "foreignNet": -33,
+      "trustNet": -1
+    },
+    "8210": {
+      "foreignNet": -26,
+      "trustNet": 1
+    },
+    "2527": {
+      "foreignNet": -28,
+      "trustNet": 0
+    },
+    "3356": {
+      "foreignNet": -31,
+      "trustNet": 0
+    },
+    "2727": {
+      "foreignNet": -29,
+      "trustNet": 0
+    },
+    "2462": {
+      "foreignNet": -29,
+      "trustNet": 0
+    },
+    "9940": {
+      "foreignNet": -22,
+      "trustNet": 0
+    },
+    "2911": {
+      "foreignNet": -29,
+      "trustNet": 0
+    },
+    "4306": {
+      "foreignNet": -29,
+      "trustNet": 0
+    },
+    "2850": {
+      "foreignNet": -30,
+      "trustNet": 0
+    },
+    "2032": {
+      "foreignNet": -29,
+      "trustNet": 0
+    },
+    "6142": {
+      "foreignNet": -36,
+      "trustNet": 0
+    },
+    "1414": {
+      "foreignNet": -32,
+      "trustNet": 0
+    },
+    "3052": {
+      "foreignNet": -33,
+      "trustNet": 0
+    },
+    "2849": {
+      "foreignNet": -37,
+      "trustNet": 0
+    },
+    "2072": {
+      "foreignNet": -34,
+      "trustNet": 0
+    },
+    "2723": {
+      "foreignNet": -35,
+      "trustNet": 0
+    },
+    "1459": {
+      "foreignNet": -33,
+      "trustNet": 0
+    },
+    "5203": {
+      "foreignNet": -36,
+      "trustNet": 0
+    },
+    "2514": {
+      "foreignNet": -36,
+      "trustNet": 0
+    },
+    "2704": {
+      "foreignNet": -39,
+      "trustNet": 0
+    },
+    "7768": {
+      "foreignNet": -42,
+      "trustNet": 0
+    },
+    "6196": {
+      "foreignNet": -3,
+      "trustNet": -39
+    },
+    "3443": {
+      "foreignNet": -167,
+      "trustNet": 140
+    },
+    "6689": {
+      "foreignNet": -43,
+      "trustNet": 0
+    },
+    "1109": {
+      "foreignNet": -42,
+      "trustNet": 0
+    },
+    "1473": {
+      "foreignNet": -47,
+      "trustNet": 0
+    },
+    "1457": {
+      "foreignNet": -47,
+      "trustNet": 0
+    },
+    "7827": {
+      "foreignNet": -67,
+      "trustNet": 0
+    },
+    "3049": {
+      "foreignNet": -140,
+      "trustNet": 0
+    },
+    "3661": {
+      "foreignNet": -117,
+      "trustNet": 69
+    },
+    "3543": {
+      "foreignNet": -54,
+      "trustNet": 0
+    },
+    "6141": {
+      "foreignNet": -52,
+      "trustNet": 0
+    },
+    "8103": {
+      "foreignNet": -51,
+      "trustNet": 0
+    },
+    "2459": {
+      "foreignNet": -56,
+      "trustNet": 0
+    },
+    "1773": {
+      "foreignNet": -51,
+      "trustNet": 0
+    },
+    "2241": {
+      "foreignNet": -59,
+      "trustNet": 0
+    },
+    "4999": {
+      "foreignNet": -58,
+      "trustNet": 0
+    },
+    "3017": {
+      "foreignNet": -252,
+      "trustNet": 122
+    },
+    "2905": {
+      "foreignNet": -60,
+      "trustNet": 0
+    },
+    "2316": {
+      "foreignNet": -171,
+      "trustNet": 0
+    },
+    "7788": {
+      "foreignNet": -82,
+      "trustNet": 0
+    },
+    "3518": {
+      "foreignNet": -65,
+      "trustNet": 0
+    },
+    "6531": {
+      "foreignNet": 150,
+      "trustNet": -208
+    },
+    "3189": {
+      "foreignNet": 1332,
+      "trustNet": -1361
+    },
+    "3048": {
+      "foreignNet": -57,
+      "trustNet": 0
+    },
+    "6756": {
+      "foreignNet": -71,
+      "trustNet": 0
+    },
+    "6271": {
+      "foreignNet": -221,
+      "trustNet": 80
+    },
+    "5522": {
+      "foreignNet": 37,
+      "trustNet": -2
+    },
+    "6994": {
+      "foreignNet": -73,
+      "trustNet": 0
+    },
+    "2006": {
+      "foreignNet": -125,
+      "trustNet": 64
+    },
+    "3044": {
+      "foreignNet": -109,
+      "trustNet": -1
+    },
+    "6152": {
+      "foreignNet": -95,
+      "trustNet": 0
+    },
+    "1732": {
+      "foreignNet": -84,
+      "trustNet": 0
+    },
+    "6164": {
+      "foreignNet": -88,
+      "trustNet": 0
+    },
+    "3055": {
+      "foreignNet": -119,
+      "trustNet": 0
+    },
+    "5434": {
+      "foreignNet": -87,
+      "trustNet": -8
+    },
+    "2387": {
+      "foreignNet": -98,
+      "trustNet": 0
+    },
+    "3717": {
+      "foreignNet": -44,
+      "trustNet": 0
+    },
+    "6467": {
+      "foreignNet": -105,
+      "trustNet": 0
+    },
+    "3665": {
+      "foreignNet": 1102,
+      "trustNet": -1313
+    },
+    "2812": {
+      "foreignNet": -95,
+      "trustNet": 0
+    },
+    "6456": {
+      "foreignNet": -227,
+      "trustNet": 0
+    },
+    "2637": {
+      "foreignNet": -72,
+      "trustNet": -2
+    },
+    "3167": {
+      "foreignNet": -131,
+      "trustNet": 0
+    },
+    "8213": {
+      "foreignNet": -168,
+      "trustNet": 0
+    },
+    "6526": {
+      "foreignNet": -220,
+      "trustNet": 68
+    },
+    "2417": {
+      "foreignNet": -147,
+      "trustNet": 0
+    },
+    "2305": {
+      "foreignNet": -147,
+      "trustNet": 0
+    },
+    "6415": {
+      "foreignNet": -147,
+      "trustNet": 1
+    },
+    "6614": {
+      "foreignNet": -138,
+      "trustNet": 0
+    },
+    "1560": {
+      "foreignNet": 196,
+      "trustNet": -361
+    },
+    "2471": {
+      "foreignNet": -164,
+      "trustNet": 0
+    },
+    "2915": {
+      "foreignNet": -161,
+      "trustNet": -2
+    },
+    "2327": {
+      "foreignNet": -259,
+      "trustNet": -202
+    },
+    "2328": {
+      "foreignNet": -190,
+      "trustNet": -178
+    },
+    "6426": {
+      "foreignNet": -216,
+      "trustNet": 0
+    },
+    "2379": {
+      "foreignNet": -247,
+      "trustNet": 34
+    },
+    "6213": {
+      "foreignNet": -299,
+      "trustNet": -1
+    },
+    "2451": {
+      "foreignNet": -195,
+      "trustNet": -16
+    },
+    "2882": {
+      "foreignNet": -330,
+      "trustNet": -105
+    },
+    "1714": {
+      "foreignNet": -270,
+      "trustNet": 0
+    },
+    "1708": {
+      "foreignNet": -228,
+      "trustNet": 0
+    },
+    "1718": {
+      "foreignNet": -171,
+      "trustNet": 0
+    },
+    "9958": {
+      "foreignNet": -254,
+      "trustNet": 0
+    },
+    "6269": {
+      "foreignNet": -187,
+      "trustNet": 0
+    },
+    "3010": {
+      "foreignNet": -245,
+      "trustNet": -1
+    },
+    "2476": {
+      "foreignNet": -316,
+      "trustNet": 0
+    },
+    "2439": {
+      "foreignNet": -261,
+      "trustNet": -5
+    },
+    "2497": {
+      "foreignNet": -259,
+      "trustNet": 0
+    },
+    "6757": {
+      "foreignNet": -216,
+      "trustNet": -65
+    },
+    "4960": {
+      "foreignNet": -315,
+      "trustNet": 0
+    },
+    "3714": {
+      "foreignNet": -322,
+      "trustNet": 0
+    },
+    "6209": {
+      "foreignNet": -383,
+      "trustNet": 0
+    },
+    "2454": {
+      "foreignNet": -544,
+      "trustNet": 63
+    },
+    "3149": {
+      "foreignNet": -374,
+      "trustNet": 0
+    },
+    "2468": {
+      "foreignNet": -371,
+      "trustNet": 0
+    },
+    "4927": {
+      "foreignNet": -424,
+      "trustNet": 0
+    },
+    "5521": {
+      "foreignNet": -427,
+      "trustNet": 0
+    },
+    "2383": {
+      "foreignNet": -566,
+      "trustNet": 80
+    },
+    "6949": {
+      "foreignNet": -100,
+      "trustNet": 0
+    },
+    "6533": {
+      "foreignNet": -477,
+      "trustNet": 0
+    },
+    "2855": {
+      "foreignNet": -563,
+      "trustNet": 77
+    },
+    "2465": {
+      "foreignNet": -528,
+      "trustNet": 0
+    },
+    "5880": {
+      "foreignNet": -804,
+      "trustNet": -4
+    },
+    "3051": {
+      "foreignNet": -565,
+      "trustNet": 0
+    },
+    "3006": {
+      "foreignNet": -624,
+      "trustNet": 67
+    },
+    "6108": {
+      "foreignNet": -590,
+      "trustNet": 0
+    },
+    "1909": {
+      "foreignNet": -643,
+      "trustNet": 0
+    },
+    "4576": {
+      "foreignNet": -726,
+      "trustNet": 44
+    },
+    "1326": {
+      "foreignNet": -726,
+      "trustNet": 18
+    },
+    "2466": {
+      "foreignNet": -683,
+      "trustNet": 0
+    },
+    "3617": {
+      "foreignNet": -674,
+      "trustNet": 0
+    },
+    "2603": {
+      "foreignNet": -1381,
+      "trustNet": 670
+    },
+    "2484": {
+      "foreignNet": -790,
+      "trustNet": 0
+    },
+    "2409": {
+      "foreignNet": -1425,
+      "trustNet": 15
+    },
+    "2903": {
+      "foreignNet": 224,
+      "trustNet": -980
+    },
+    "6285": {
+      "foreignNet": -1813,
+      "trustNet": 733
+    },
+    "2887": {
+      "foreignNet": -2421,
+      "trustNet": 1035
+    },
+    "4919": {
+      "foreignNet": -949,
+      "trustNet": 0
+    },
+    "5871": {
+      "foreignNet": -914,
+      "trustNet": -26
+    },
+    "2889": {
+      "foreignNet": -919,
+      "trustNet": 0
+    },
+    "1101": {
+      "foreignNet": -889,
+      "trustNet": -2
+    },
+    "2027": {
+      "foreignNet": -1733,
+      "trustNet": 785
+    },
+    "4526": {
+      "foreignNet": -722,
+      "trustNet": 0
+    },
+    "2492": {
+      "foreignNet": -878,
+      "trustNet": 2
+    },
+    "2606": {
+      "foreignNet": -931,
+      "trustNet": 0
+    },
+    "2347": {
+      "foreignNet": -1577,
+      "trustNet": 533
+    },
+    "2413": {
+      "foreignNet": -954,
+      "trustNet": 0
+    },
+    "3037": {
+      "foreignNet": 1101,
+      "trustNet": -2491
+    },
+    "3605": {
+      "foreignNet": -1161,
+      "trustNet": 150
+    },
+    "2368": {
+      "foreignNet": 1126,
+      "trustNet": -2390
+    },
+    "1402": {
+      "foreignNet": -758,
+      "trustNet": -312
+    },
+    "2881": {
+      "foreignNet": -1639,
+      "trustNet": 139
+    },
+    "6834": {
+      "foreignNet": -1139,
+      "trustNet": 0
+    },
+    "3035": {
+      "foreignNet": -1162,
+      "trustNet": 73
+    },
+    "0055": {
+      "foreignNet": 20,
+      "trustNet": 0
+    },
+    "4916": {
+      "foreignNet": -1416,
+      "trustNet": 78
+    },
+    "2312": {
+      "foreignNet": -113,
+      "trustNet": -1057
+    },
+    "2464": {
+      "foreignNet": -1426,
+      "trustNet": 111
+    },
+    "2308": {
+      "foreignNet": 171,
+      "trustNet": -1773
+    },
+    "2313": {
+      "foreignNet": -1917,
+      "trustNet": -3
+    },
+    "2884": {
+      "foreignNet": -3375,
+      "trustNet": 634
+    },
+    "3711": {
+      "foreignNet": -3556,
+      "trustNet": 1027
+    },
+    "2408": {
+      "foreignNet": -2089,
+      "trustNet": 3
+    },
+    "2646": {
+      "foreignNet": -2075,
+      "trustNet": 0
+    },
+    "9904": {
+      "foreignNet": -2315,
+      "trustNet": 0
+    },
+    "6443": {
+      "foreignNet": -2123,
+      "trustNet": 0
+    },
+    "2886": {
+      "foreignNet": -2237,
+      "trustNet": -932
+    },
+    "1102": {
+      "foreignNet": -2265,
+      "trustNet": -68
+    },
+    "1303": {
+      "foreignNet": -2239,
+      "trustNet": -1382
+    },
+    "2633": {
+      "foreignNet": 1011,
+      "trustNet": -4329
+    },
+    "2367": {
+      "foreignNet": -3086,
+      "trustNet": 1
+    },
+    "2618": {
+      "foreignNet": -4121,
+      "trustNet": 421
+    },
+    "2834": {
+      "foreignNet": -4448,
+      "trustNet": 0
+    },
+    "2890": {
+      "foreignNet": -5343,
+      "trustNet": 1292
+    },
+    "1416": {
+      "foreignNet": -4965,
+      "trustNet": 0
+    },
+    "3715": {
+      "foreignNet": -5283,
+      "trustNet": 0
+    },
+    "2344": {
+      "foreignNet": -4946,
+      "trustNet": -127
+    },
+    "2610": {
+      "foreignNet": -10364,
+      "trustNet": 1947
+    },
+    "2330": {
+      "foreignNet": -11326,
+      "trustNet": -185
+    },
+    "1802": {
+      "foreignNet": -11119,
+      "trustNet": -20
+    },
+    "0053": {
+      "foreignNet": 1,
+      "trustNet": 0
+    },
+    "0056": {
+      "foreignNet": 7800,
+      "trustNet": -11850
+    },
+    "2355": {
+      "foreignNet": -19116,
+      "trustNet": 0
+    },
+    "0050": {
+      "foreignNet": -21570,
+      "trustNet": 1600
+    }
+  },
   "20261207": {
     "2303": {
       "foreignNet": 16124,
@@ -17265,4352 +21571,6 @@
     "2002": {
       "foreignNet": -19389,
       "trustNet": -49
-    }
-  },
-  "20261130": {
-    "0050": {
-      "foreignNet": 42643,
-      "trustNet": 5617
-    },
-    "2618": {
-      "foreignNet": 25604,
-      "trustNet": 11869
-    },
-    "2303": {
-      "foreignNet": 12241,
-      "trustNet": 19266
-    },
-    "3481": {
-      "foreignNet": 22982,
-      "trustNet": 1226
-    },
-    "2002": {
-      "foreignNet": 22132,
-      "trustNet": 99
-    },
-    "2610": {
-      "foreignNet": 9535,
-      "trustNet": 6411
-    },
-    "2409": {
-      "foreignNet": 14134,
-      "trustNet": -8
-    },
-    "0052": {
-      "foreignNet": 3110,
-      "trustNet": 100
-    },
-    "2412": {
-      "foreignNet": -9927,
-      "trustNet": 21111
-    },
-    "6770": {
-      "foreignNet": 9984,
-      "trustNet": -4
-    },
-    "1802": {
-      "foreignNet": 11696,
-      "trustNet": -2707
-    },
-    "2408": {
-      "foreignNet": 8205,
-      "trustNet": -1466
-    },
-    "2323": {
-      "foreignNet": 6052,
-      "trustNet": 0
-    },
-    "2355": {
-      "foreignNet": 6395,
-      "trustNet": -1
-    },
-    "2886": {
-      "foreignNet": -32201,
-      "trustNet": 38238
-    },
-    "2344": {
-      "foreignNet": 8165,
-      "trustNet": -1903
-    },
-    "3045": {
-      "foreignNet": 3256,
-      "trustNet": 1666
-    },
-    "2330": {
-      "foreignNet": 3663,
-      "trustNet": 1241
-    },
-    "9933": {
-      "foreignNet": 5178,
-      "trustNet": 1
-    },
-    "1301": {
-      "foreignNet": 6532,
-      "trustNet": -1850
-    },
-    "4916": {
-      "foreignNet": 4156,
-      "trustNet": 0
-    },
-    "1101": {
-      "foreignNet": 58,
-      "trustNet": 5029
-    },
-    "3711": {
-      "foreignNet": -343,
-      "trustNet": 4547
-    },
-    "1303": {
-      "foreignNet": 1831,
-      "trustNet": 1705
-    },
-    "2885": {
-      "foreignNet": 6531,
-      "trustNet": -3071
-    },
-    "1326": {
-      "foreignNet": 3647,
-      "trustNet": 65
-    },
-    "1605": {
-      "foreignNet": 3724,
-      "trustNet": 3
-    },
-    "2317": {
-      "foreignNet": 4027,
-      "trustNet": -615
-    },
-    "2367": {
-      "foreignNet": 3133,
-      "trustNet": 0
-    },
-    "3231": {
-      "foreignNet": 3185,
-      "trustNet": -83
-    },
-    "2468": {
-      "foreignNet": 3253,
-      "trustNet": 0
-    },
-    "3715": {
-      "foreignNet": 3068,
-      "trustNet": 0
-    },
-    "2027": {
-      "foreignNet": 2614,
-      "trustNet": 286
-    },
-    "4958": {
-      "foreignNet": 2167,
-      "trustNet": 625
-    },
-    "2880": {
-      "foreignNet": 16347,
-      "trustNet": -13386
-    },
-    "6505": {
-      "foreignNet": 2190,
-      "trustNet": 335
-    },
-    "2327": {
-      "foreignNet": 3672,
-      "trustNet": -1210
-    },
-    "2492": {
-      "foreignNet": 2352,
-      "trustNet": 325
-    },
-    "2301": {
-      "foreignNet": -5234,
-      "trustNet": 7647
-    },
-    "9105": {
-      "foreignNet": 2477,
-      "trustNet": 0
-    },
-    "8150": {
-      "foreignNet": 4358,
-      "trustNet": -2030
-    },
-    "6116": {
-      "foreignNet": 2345,
-      "trustNet": 0
-    },
-    "2337": {
-      "foreignNet": 1910,
-      "trustNet": 2
-    },
-    "6949": {
-      "foreignNet": 2319,
-      "trustNet": 0
-    },
-    "3576": {
-      "foreignNet": 2212,
-      "trustNet": 0
-    },
-    "2454": {
-      "foreignNet": 1416,
-      "trustNet": 653
-    },
-    "3714": {
-      "foreignNet": 1994,
-      "trustNet": 1
-    },
-    "5876": {
-      "foreignNet": 8573,
-      "trustNet": -6554
-    },
-    "2332": {
-      "foreignNet": 1682,
-      "trustNet": 0
-    },
-    "1808": {
-      "foreignNet": 1832,
-      "trustNet": 0
-    },
-    "2449": {
-      "foreignNet": 1568,
-      "trustNet": 154
-    },
-    "1528": {
-      "foreignNet": 1614,
-      "trustNet": 0
-    },
-    "2883": {
-      "foreignNet": 2929,
-      "trustNet": -1396
-    },
-    "3673": {
-      "foreignNet": 1362,
-      "trustNet": 0
-    },
-    "3006": {
-      "foreignNet": 1588,
-      "trustNet": 0
-    },
-    "2464": {
-      "foreignNet": 1381,
-      "trustNet": 0
-    },
-    "2312": {
-      "foreignNet": 1157,
-      "trustNet": -4
-    },
-    "3035": {
-      "foreignNet": 1177,
-      "trustNet": 0
-    },
-    "2352": {
-      "foreignNet": 1372,
-      "trustNet": -4
-    },
-    "6271": {
-      "foreignNet": 949,
-      "trustNet": 393
-    },
-    "3450": {
-      "foreignNet": 1439,
-      "trustNet": -225
-    },
-    "3189": {
-      "foreignNet": 1602,
-      "trustNet": -570
-    },
-    "4722": {
-      "foreignNet": 1201,
-      "trustNet": 0
-    },
-    "3029": {
-      "foreignNet": 1105,
-      "trustNet": -1
-    },
-    "2481": {
-      "foreignNet": 1105,
-      "trustNet": 1
-    },
-    "4960": {
-      "foreignNet": 1182,
-      "trustNet": 0
-    },
-    "2426": {
-      "foreignNet": 1049,
-      "trustNet": 0
-    },
-    "1477": {
-      "foreignNet": 1115,
-      "trustNet": -6
-    },
-    "6239": {
-      "foreignNet": 1266,
-      "trustNet": -229
-    },
-    "1504": {
-      "foreignNet": 997,
-      "trustNet": -6
-    },
-    "2542": {
-      "foreignNet": 1177,
-      "trustNet": -169
-    },
-    "6278": {
-      "foreignNet": -1105,
-      "trustNet": 2145
-    },
-    "2489": {
-      "foreignNet": 1328,
-      "trustNet": -4
-    },
-    "1711": {
-      "foreignNet": 880,
-      "trustNet": 0
-    },
-    "4977": {
-      "foreignNet": 841,
-      "trustNet": 0
-    },
-    "6834": {
-      "foreignNet": 835,
-      "trustNet": 0
-    },
-    "5243": {
-      "foreignNet": 836,
-      "trustNet": 0
-    },
-    "4919": {
-      "foreignNet": 773,
-      "trustNet": 0
-    },
-    "3149": {
-      "foreignNet": 830,
-      "trustNet": 0
-    },
-    "2413": {
-      "foreignNet": 829,
-      "trustNet": 0
-    },
-    "2453": {
-      "foreignNet": 821,
-      "trustNet": 0
-    },
-    "3406": {
-      "foreignNet": 990,
-      "trustNet": -212
-    },
-    "2855": {
-      "foreignNet": 495,
-      "trustNet": 300
-    },
-    "6282": {
-      "foreignNet": 776,
-      "trustNet": 0
-    },
-    "5880": {
-      "foreignNet": 964,
-      "trustNet": -57
-    },
-    "2369": {
-      "foreignNet": 784,
-      "trustNet": 0
-    },
-    "4989": {
-      "foreignNet": 769,
-      "trustNet": 0
-    },
-    "3049": {
-      "foreignNet": 630,
-      "trustNet": 0
-    },
-    "6919": {
-      "foreignNet": 767,
-      "trustNet": 0
-    },
-    "8213": {
-      "foreignNet": 761,
-      "trustNet": -5
-    },
-    "1709": {
-      "foreignNet": 732,
-      "trustNet": 0
-    },
-    "2603": {
-      "foreignNet": 20910,
-      "trustNet": -20320
-    },
-    "6112": {
-      "foreignNet": 729,
-      "trustNet": 0
-    },
-    "8039": {
-      "foreignNet": 703,
-      "trustNet": 0
-    },
-    "2368": {
-      "foreignNet": 78,
-      "trustNet": 456
-    },
-    "2498": {
-      "foreignNet": 711,
-      "trustNet": 0
-    },
-    "1513": {
-      "foreignNet": 735,
-      "trustNet": -11
-    },
-    "8070": {
-      "foreignNet": 691,
-      "trustNet": 0
-    },
-    "6442": {
-      "foreignNet": 334,
-      "trustNet": 307
-    },
-    "6168": {
-      "foreignNet": 677,
-      "trustNet": 0
-    },
-    "6226": {
-      "foreignNet": 671,
-      "trustNet": 0
-    },
-    "6456": {
-      "foreignNet": 642,
-      "trustNet": 0
-    },
-    "3661": {
-      "foreignNet": 528,
-      "trustNet": 51
-    },
-    "3023": {
-      "foreignNet": 515,
-      "trustNet": 111
-    },
-    "2313": {
-      "foreignNet": -1799,
-      "trustNet": 2884
-    },
-    "2371": {
-      "foreignNet": 514,
-      "trustNet": 0
-    },
-    "1305": {
-      "foreignNet": 618,
-      "trustNet": 0
-    },
-    "2399": {
-      "foreignNet": 619,
-      "trustNet": 0
-    },
-    "4566": {
-      "foreignNet": 601,
-      "trustNet": 0
-    },
-    "4927": {
-      "foreignNet": 517,
-      "trustNet": 0
-    },
-    "5434": {
-      "foreignNet": 631,
-      "trustNet": -54
-    },
-    "2406": {
-      "foreignNet": 534,
-      "trustNet": 0
-    },
-    "5521": {
-      "foreignNet": 553,
-      "trustNet": 0
-    },
-    "2101": {
-      "foreignNet": 502,
-      "trustNet": 0
-    },
-    "5388": {
-      "foreignNet": 565,
-      "trustNet": -1
-    },
-    "2472": {
-      "foreignNet": 511,
-      "trustNet": -1
-    },
-    "2328": {
-      "foreignNet": 443,
-      "trustNet": 0
-    },
-    "6672": {
-      "foreignNet": 524,
-      "trustNet": 0
-    },
-    "4576": {
-      "foreignNet": 432,
-      "trustNet": 0
-    },
-    "2486": {
-      "foreignNet": 493,
-      "trustNet": 0
-    },
-    "2465": {
-      "foreignNet": 435,
-      "trustNet": 0
-    },
-    "2401": {
-      "foreignNet": 450,
-      "trustNet": 0
-    },
-    "2451": {
-      "foreignNet": -300,
-      "trustNet": 781
-    },
-    "2402": {
-      "foreignNet": 472,
-      "trustNet": 0
-    },
-    "3019": {
-      "foreignNet": 606,
-      "trustNet": 0
-    },
-    "2329": {
-      "foreignNet": 497,
-      "trustNet": 0
-    },
-    "1809": {
-      "foreignNet": 453,
-      "trustNet": 0
-    },
-    "6108": {
-      "foreignNet": 447,
-      "trustNet": 0
-    },
-    "2478": {
-      "foreignNet": 441,
-      "trustNet": 0
-    },
-    "2455": {
-      "foreignNet": 16,
-      "trustNet": 436
-    },
-    "3380": {
-      "foreignNet": 419,
-      "trustNet": 1
-    },
-    "3037": {
-      "foreignNet": -136,
-      "trustNet": 479
-    },
-    "8131": {
-      "foreignNet": 416,
-      "trustNet": 0
-    },
-    "4720": {
-      "foreignNet": 417,
-      "trustNet": 0
-    },
-    "2388": {
-      "foreignNet": 403,
-      "trustNet": 0
-    },
-    "4904": {
-      "foreignNet": 1282,
-      "trustNet": -600
-    },
-    "1416": {
-      "foreignNet": 412,
-      "trustNet": 0
-    },
-    "1229": {
-      "foreignNet": 457,
-      "trustNet": 3
-    },
-    "2484": {
-      "foreignNet": 386,
-      "trustNet": 0
-    },
-    "3033": {
-      "foreignNet": -367,
-      "trustNet": 712
-    },
-    "6706": {
-      "foreignNet": 336,
-      "trustNet": 0
-    },
-    "2374": {
-      "foreignNet": 367,
-      "trustNet": 0
-    },
-    "1519": {
-      "foreignNet": 40,
-      "trustNet": 266
-    },
-    "2548": {
-      "foreignNet": 408,
-      "trustNet": 0
-    },
-    "3167": {
-      "foreignNet": 332,
-      "trustNet": 28
-    },
-    "6614": {
-      "foreignNet": 351,
-      "trustNet": 0
-    },
-    "1727": {
-      "foreignNet": 303,
-      "trustNet": 78
-    },
-    "2851": {
-      "foreignNet": 383,
-      "trustNet": 0
-    },
-    "8105": {
-      "foreignNet": 347,
-      "trustNet": 0
-    },
-    "1444": {
-      "foreignNet": 344,
-      "trustNet": 0
-    },
-    "2207": {
-      "foreignNet": 339,
-      "trustNet": -1
-    },
-    "2049": {
-      "foreignNet": 139,
-      "trustNet": 0
-    },
-    "4906": {
-      "foreignNet": 364,
-      "trustNet": 0
-    },
-    "2034": {
-      "foreignNet": 325,
-      "trustNet": 0
-    },
-    "3090": {
-      "foreignNet": 312,
-      "trustNet": 0
-    },
-    "2646": {
-      "foreignNet": 388,
-      "trustNet": 2
-    },
-    "2338": {
-      "foreignNet": 307,
-      "trustNet": 0
-    },
-    "3062": {
-      "foreignNet": 313,
-      "trustNet": 0
-    },
-    "3717": {
-      "foreignNet": 321,
-      "trustNet": 0
-    },
-    "1409": {
-      "foreignNet": 305,
-      "trustNet": 1
-    },
-    "2302": {
-      "foreignNet": 310,
-      "trustNet": 0
-    },
-    "8110": {
-      "foreignNet": 292,
-      "trustNet": 0
-    },
-    "6416": {
-      "foreignNet": 313,
-      "trustNet": 0
-    },
-    "1717": {
-      "foreignNet": 354,
-      "trustNet": 2
-    },
-    "2363": {
-      "foreignNet": 248,
-      "trustNet": 0
-    },
-    "3030": {
-      "foreignNet": 272,
-      "trustNet": 1
-    },
-    "6176": {
-      "foreignNet": 280,
-      "trustNet": 0
-    },
-    "6446": {
-      "foreignNet": 304,
-      "trustNet": -1
-    },
-    "6689": {
-      "foreignNet": 279,
-      "trustNet": 0
-    },
-    "6209": {
-      "foreignNet": 255,
-      "trustNet": 0
-    },
-    "2634": {
-      "foreignNet": 382,
-      "trustNet": 2
-    },
-    "3048": {
-      "foreignNet": 255,
-      "trustNet": 0
-    },
-    "1597": {
-      "foreignNet": 264,
-      "trustNet": 0
-    },
-    "2010": {
-      "foreignNet": 241,
-      "trustNet": 0
-    },
-    "1514": {
-      "foreignNet": 257,
-      "trustNet": -1
-    },
-    "3305": {
-      "foreignNet": 186,
-      "trustNet": 0
-    },
-    "4540": {
-      "foreignNet": 263,
-      "trustNet": 0
-    },
-    "5234": {
-      "foreignNet": 255,
-      "trustNet": 2
-    },
-    "3047": {
-      "foreignNet": 247,
-      "trustNet": 0
-    },
-    "3055": {
-      "foreignNet": 272,
-      "trustNet": 0
-    },
-    "6668": {
-      "foreignNet": 257,
-      "trustNet": 0
-    },
-    "6533": {
-      "foreignNet": 260,
-      "trustNet": 0
-    },
-    "6139": {
-      "foreignNet": 236,
-      "trustNet": -27
-    },
-    "1503": {
-      "foreignNet": 218,
-      "trustNet": -3
-    },
-    "8215": {
-      "foreignNet": 260,
-      "trustNet": 0
-    },
-    "4915": {
-      "foreignNet": -160,
-      "trustNet": 424
-    },
-    "5285": {
-      "foreignNet": 239,
-      "trustNet": 0
-    },
-    "2379": {
-      "foreignNet": 1396,
-      "trustNet": -1312
-    },
-    "2305": {
-      "foreignNet": 223,
-      "trustNet": 0
-    },
-    "3013": {
-      "foreignNet": 222,
-      "trustNet": 1
-    },
-    "2419": {
-      "foreignNet": 196,
-      "trustNet": 0
-    },
-    "3028": {
-      "foreignNet": 224,
-      "trustNet": -4
-    },
-    "2347": {
-      "foreignNet": -3124,
-      "trustNet": 3353
-    },
-    "2331": {
-      "foreignNet": 159,
-      "trustNet": 0
-    },
-    "2543": {
-      "foreignNet": 235,
-      "trustNet": 0
-    },
-    "2349": {
-      "foreignNet": 217,
-      "trustNet": 0
-    },
-    "6155": {
-      "foreignNet": 213,
-      "trustNet": 0
-    },
-    "2441": {
-      "foreignNet": 333,
-      "trustNet": -154
-    },
-    "6153": {
-      "foreignNet": 212,
-      "trustNet": 0
-    },
-    "2436": {
-      "foreignNet": 203,
-      "trustNet": 0
-    },
-    "2365": {
-      "foreignNet": 197,
-      "trustNet": 0
-    },
-    "8261": {
-      "foreignNet": 188,
-      "trustNet": 0
-    },
-    "6830": {
-      "foreignNet": 185,
-      "trustNet": 0
-    },
-    "1617": {
-      "foreignNet": 178,
-      "trustNet": 0
-    },
-    "6196": {
-      "foreignNet": 189,
-      "trustNet": -1
-    },
-    "3004": {
-      "foreignNet": 162,
-      "trustNet": 0
-    },
-    "3704": {
-      "foreignNet": 189,
-      "trustNet": 0
-    },
-    "4956": {
-      "foreignNet": 180,
-      "trustNet": 0
-    },
-    "3094": {
-      "foreignNet": 184,
-      "trustNet": 0
-    },
-    "1476": {
-      "foreignNet": 199,
-      "trustNet": -30
-    },
-    "2428": {
-      "foreignNet": 169,
-      "trustNet": 9
-    },
-    "3135": {
-      "foreignNet": 176,
-      "trustNet": 0
-    },
-    "6782": {
-      "foreignNet": 137,
-      "trustNet": 0
-    },
-    "6757": {
-      "foreignNet": 246,
-      "trustNet": -100
-    },
-    "1810": {
-      "foreignNet": 169,
-      "trustNet": 0
-    },
-    "2359": {
-      "foreignNet": 164,
-      "trustNet": 0
-    },
-    "2471": {
-      "foreignNet": 172,
-      "trustNet": 0
-    },
-    "3059": {
-      "foreignNet": 207,
-      "trustNet": -1
-    },
-    "6202": {
-      "foreignNet": 160,
-      "trustNet": 0
-    },
-    "2425": {
-      "foreignNet": 156,
-      "trustNet": 0
-    },
-    "6789": {
-      "foreignNet": 159,
-      "trustNet": 0
-    },
-    "1795": {
-      "foreignNet": 122,
-      "trustNet": 0
-    },
-    "3209": {
-      "foreignNet": 161,
-      "trustNet": 0
-    },
-    "2495": {
-      "foreignNet": 168,
-      "trustNet": -1
-    },
-    "3060": {
-      "foreignNet": 140,
-      "trustNet": 0
-    },
-    "2254": {
-      "foreignNet": 146,
-      "trustNet": 0
-    },
-    "2353": {
-      "foreignNet": 63,
-      "trustNet": -11
-    },
-    "6526": {
-      "foreignNet": 143,
-      "trustNet": -1
-    },
-    "2030": {
-      "foreignNet": 131,
-      "trustNet": 0
-    },
-    "3312": {
-      "foreignNet": 153,
-      "trustNet": 0
-    },
-    "7711": {
-      "foreignNet": 114,
-      "trustNet": 5
-    },
-    "6756": {
-      "foreignNet": 141,
-      "trustNet": 0
-    },
-    "1304": {
-      "foreignNet": 108,
-      "trustNet": 0
-    },
-    "3014": {
-      "foreignNet": -112,
-      "trustNet": 238
-    },
-    "3051": {
-      "foreignNet": 139,
-      "trustNet": 0
-    },
-    "3437": {
-      "foreignNet": 132,
-      "trustNet": 0
-    },
-    "2233": {
-      "foreignNet": 129,
-      "trustNet": 0
-    },
-    "3041": {
-      "foreignNet": 128,
-      "trustNet": 0
-    },
-    "6438": {
-      "foreignNet": 122,
-      "trustNet": 0
-    },
-    "6477": {
-      "foreignNet": 125,
-      "trustNet": 0
-    },
-    "3311": {
-      "foreignNet": 125,
-      "trustNet": 0
-    },
-    "6214": {
-      "foreignNet": 282,
-      "trustNet": -154
-    },
-    "2850": {
-      "foreignNet": 126,
-      "trustNet": 0
-    },
-    "2476": {
-      "foreignNet": 98,
-      "trustNet": 0
-    },
-    "3591": {
-      "foreignNet": 127,
-      "trustNet": 0
-    },
-    "2395": {
-      "foreignNet": 155,
-      "trustNet": 3
-    },
-    "7710": {
-      "foreignNet": 117,
-      "trustNet": 0
-    },
-    "3031": {
-      "foreignNet": 115,
-      "trustNet": 0
-    },
-    "8404": {
-      "foreignNet": 117,
-      "trustNet": 0
-    },
-    "4585": {
-      "foreignNet": 101,
-      "trustNet": 0
-    },
-    "3054": {
-      "foreignNet": 112,
-      "trustNet": 0
-    },
-    "4968": {
-      "foreignNet": 105,
-      "trustNet": 0
-    },
-    "1618": {
-      "foreignNet": 102,
-      "trustNet": 0
-    },
-    "3563": {
-      "foreignNet": 96,
-      "trustNet": 0
-    },
-    "5608": {
-      "foreignNet": 108,
-      "trustNet": 0
-    },
-    "5284": {
-      "foreignNet": 103,
-      "trustNet": 0
-    },
-    "9938": {
-      "foreignNet": 120,
-      "trustNet": -7
-    },
-    "6957": {
-      "foreignNet": 89,
-      "trustNet": 0
-    },
-    "7610": {
-      "foreignNet": 100,
-      "trustNet": 0
-    },
-    "8104": {
-      "foreignNet": 100,
-      "trustNet": 0
-    },
-    "4562": {
-      "foreignNet": 101,
-      "trustNet": 0
-    },
-    "2597": {
-      "foreignNet": 122,
-      "trustNet": 1
-    },
-    "4976": {
-      "foreignNet": 104,
-      "trustNet": 0
-    },
-    "6177": {
-      "foreignNet": 97,
-      "trustNet": -7
-    },
-    "3712": {
-      "foreignNet": 95,
-      "trustNet": 0
-    },
-    "4571": {
-      "foreignNet": 105,
-      "trustNet": 0
-    },
-    "2417": {
-      "foreignNet": 94,
-      "trustNet": 0
-    },
-    "2009": {
-      "foreignNet": 93,
-      "trustNet": 0
-    },
-    "8374": {
-      "foreignNet": 92,
-      "trustNet": 0
-    },
-    "8163": {
-      "foreignNet": 88,
-      "trustNet": 0
-    },
-    "2467": {
-      "foreignNet": 80,
-      "trustNet": 6
-    },
-    "8249": {
-      "foreignNet": 88,
-      "trustNet": 0
-    },
-    "1721": {
-      "foreignNet": 89,
-      "trustNet": 0
-    },
-    "3583": {
-      "foreignNet": 83,
-      "trustNet": 0
-    },
-    "2645": {
-      "foreignNet": 94,
-      "trustNet": 0
-    },
-    "1760": {
-      "foreignNet": 84,
-      "trustNet": 0
-    },
-    "3040": {
-      "foreignNet": 82,
-      "trustNet": 0
-    },
-    "7827": {
-      "foreignNet": 71,
-      "trustNet": 0
-    },
-    "3535": {
-      "foreignNet": 61,
-      "trustNet": 0
-    },
-    "4912": {
-      "foreignNet": 83,
-      "trustNet": 0
-    },
-    "2539": {
-      "foreignNet": 94,
-      "trustNet": 0
-    },
-    "6742": {
-      "foreignNet": 83,
-      "trustNet": 0
-    },
-    "7822": {
-      "foreignNet": 79,
-      "trustNet": 0
-    },
-    "8033": {
-      "foreignNet": 114,
-      "trustNet": 0
-    },
-    "8271": {
-      "foreignNet": 71,
-      "trustNet": 0
-    },
-    "7786": {
-      "foreignNet": 84,
-      "trustNet": 0
-    },
-    "8028": {
-      "foreignNet": 46,
-      "trustNet": 0
-    },
-    "8011": {
-      "foreignNet": 75,
-      "trustNet": 0
-    },
-    "2031": {
-      "foreignNet": 59,
-      "trustNet": 0
-    },
-    "3694": {
-      "foreignNet": 89,
-      "trustNet": 0
-    },
-    "6235": {
-      "foreignNet": 73,
-      "trustNet": 0
-    },
-    "2439": {
-      "foreignNet": -172,
-      "trustNet": 271
-    },
-    "6215": {
-      "foreignNet": 80,
-      "trustNet": 0
-    },
-    "2354": {
-      "foreignNet": 49,
-      "trustNet": -4
-    },
-    "3708": {
-      "foreignNet": 69,
-      "trustNet": 0
-    },
-    "2375": {
-      "foreignNet": 60,
-      "trustNet": 0
-    },
-    "1464": {
-      "foreignNet": 66,
-      "trustNet": 0
-    },
-    "6205": {
-      "foreignNet": 71,
-      "trustNet": 0
-    },
-    "6805": {
-      "foreignNet": -83,
-      "trustNet": 135
-    },
-    "3017": {
-      "foreignNet": -489,
-      "trustNet": 636
-    },
-    "6781": {
-      "foreignNet": 57,
-      "trustNet": 0
-    },
-    "2427": {
-      "foreignNet": 62,
-      "trustNet": 0
-    },
-    "3338": {
-      "foreignNet": 64,
-      "trustNet": 0
-    },
-    "6902": {
-      "foreignNet": 66,
-      "trustNet": 0
-    },
-    "1529": {
-      "foreignNet": 62,
-      "trustNet": 0
-    },
-    "2493": {
-      "foreignNet": 49,
-      "trustNet": 0
-    },
-    "2461": {
-      "foreignNet": 37,
-      "trustNet": 0
-    },
-    "6691": {
-      "foreignNet": -137,
-      "trustNet": 195
-    },
-    "2072": {
-      "foreignNet": 201,
-      "trustNet": -144
-    },
-    "1609": {
-      "foreignNet": 84,
-      "trustNet": 0
-    },
-    "5471": {
-      "foreignNet": 59,
-      "trustNet": 0
-    },
-    "7855": {
-      "foreignNet": 56,
-      "trustNet": 0
-    },
-    "6863": {
-      "foreignNet": 56,
-      "trustNet": 0
-    },
-    "3022": {
-      "foreignNet": 52,
-      "trustNet": 0
-    },
-    "6141": {
-      "foreignNet": 60,
-      "trustNet": 0
-    },
-    "6224": {
-      "foreignNet": 52,
-      "trustNet": 0
-    },
-    "6257": {
-      "foreignNet": 39,
-      "trustNet": 0
-    },
-    "7788": {
-      "foreignNet": 36,
-      "trustNet": 0
-    },
-    "9802": {
-      "foreignNet": 57,
-      "trustNet": 0
-    },
-    "3034": {
-      "foreignNet": 1337,
-      "trustNet": -1339
-    },
-    "6515": {
-      "foreignNet": -4,
-      "trustNet": 42
-    },
-    "1316": {
-      "foreignNet": 50,
-      "trustNet": 0
-    },
-    "2731": {
-      "foreignNet": 53,
-      "trustNet": 0
-    },
-    "3543": {
-      "foreignNet": 48,
-      "trustNet": 0
-    },
-    "6449": {
-      "foreignNet": 47,
-      "trustNet": 0
-    },
-    "4106": {
-      "foreignNet": 47,
-      "trustNet": 0
-    },
-    "6269": {
-      "foreignNet": -73,
-      "trustNet": 0
-    },
-    "2480": {
-      "foreignNet": 59,
-      "trustNet": -1
-    },
-    "7765": {
-      "foreignNet": 51,
-      "trustNet": 0
-    },
-    "8210": {
-      "foreignNet": 47,
-      "trustNet": 0
-    },
-    "2231": {
-      "foreignNet": 45,
-      "trustNet": 0
-    },
-    "6133": {
-      "foreignNet": 45,
-      "trustNet": 0
-    },
-    "3021": {
-      "foreignNet": 46,
-      "trustNet": 0
-    },
-    "2405": {
-      "foreignNet": 76,
-      "trustNet": 0
-    },
-    "4739": {
-      "foreignNet": 45,
-      "trustNet": 0
-    },
-    "6933": {
-      "foreignNet": 37,
-      "trustNet": 0
-    },
-    "8454": {
-      "foreignNet": 36,
-      "trustNet": 19
-    },
-    "2404": {
-      "foreignNet": 8,
-      "trustNet": 38
-    },
-    "6189": {
-      "foreignNet": 35,
-      "trustNet": 0
-    },
-    "7799": {
-      "foreignNet": 42,
-      "trustNet": 0
-    },
-    "8478": {
-      "foreignNet": 42,
-      "trustNet": 0
-    },
-    "2342": {
-      "foreignNet": 50,
-      "trustNet": 0
-    },
-    "1563": {
-      "foreignNet": 46,
-      "trustNet": 0
-    },
-    "0061": {
-      "foreignNet": -21,
-      "trustNet": 0
-    },
-    "6525": {
-      "foreignNet": 38,
-      "trustNet": 0
-    },
-    "2392": {
-      "foreignNet": 20,
-      "trustNet": 0
-    },
-    "2038": {
-      "foreignNet": 37,
-      "trustNet": 0
-    },
-    "3027": {
-      "foreignNet": 37,
-      "trustNet": 0
-    },
-    "2820": {
-      "foreignNet": 30,
-      "trustNet": 0
-    },
-    "5269": {
-      "foreignNet": 20,
-      "trustNet": 16
-    },
-    "6243": {
-      "foreignNet": 36,
-      "trustNet": 0
-    },
-    "6541": {
-      "foreignNet": 37,
-      "trustNet": 0
-    },
-    "2236": {
-      "foreignNet": 37,
-      "trustNet": 0
-    },
-    "8222": {
-      "foreignNet": 32,
-      "trustNet": 0
-    },
-    "3622": {
-      "foreignNet": 36,
-      "trustNet": 0
-    },
-    "3518": {
-      "foreignNet": 35,
-      "trustNet": 0
-    },
-    "8429": {
-      "foreignNet": 34,
-      "trustNet": 0
-    },
-    "7769": {
-      "foreignNet": 21,
-      "trustNet": 12
-    },
-    "1515": {
-      "foreignNet": 34,
-      "trustNet": 0
-    },
-    "6909": {
-      "foreignNet": 34,
-      "trustNet": 0
-    },
-    "4148": {
-      "foreignNet": 34,
-      "trustNet": 0
-    },
-    "6861": {
-      "foreignNet": 31,
-      "trustNet": 0
-    },
-    "9136": {
-      "foreignNet": 33,
-      "trustNet": 0
-    },
-    "1603": {
-      "foreignNet": 34,
-      "trustNet": 0
-    },
-    "2535": {
-      "foreignNet": 31,
-      "trustNet": 0
-    },
-    "8473": {
-      "foreignNet": 30,
-      "trustNet": 0
-    },
-    "8103": {
-      "foreignNet": 30,
-      "trustNet": 0
-    },
-    "2208": {
-      "foreignNet": 27,
-      "trustNet": 0
-    },
-    "6937": {
-      "foreignNet": 27,
-      "trustNet": 0
-    },
-    "3413": {
-      "foreignNet": 104,
-      "trustNet": -88
-    },
-    "6472": {
-      "foreignNet": 33,
-      "trustNet": 0
-    },
-    "6191": {
-      "foreignNet": 43,
-      "trustNet": 4
-    },
-    "8072": {
-      "foreignNet": 23,
-      "trustNet": 0
-    },
-    "1616": {
-      "foreignNet": 29,
-      "trustNet": 0
-    },
-    "3607": {
-      "foreignNet": 40,
-      "trustNet": 0
-    },
-    "5203": {
-      "foreignNet": 30,
-      "trustNet": 0
-    },
-    "9919": {
-      "foreignNet": 29,
-      "trustNet": 0
-    },
-    "2722": {
-      "foreignNet": 16,
-      "trustNet": 0
-    },
-    "6695": {
-      "foreignNet": 28,
-      "trustNet": 0
-    },
-    "1465": {
-      "foreignNet": 27,
-      "trustNet": 0
-    },
-    "3596": {
-      "foreignNet": -409,
-      "trustNet": 441
-    },
-    "3046": {
-      "foreignNet": 27,
-      "trustNet": 0
-    },
-    "6719": {
-      "foreignNet": 32,
-      "trustNet": 0
-    },
-    "4949": {
-      "foreignNet": 28,
-      "trustNet": 0
-    },
-    "3645": {
-      "foreignNet": 27,
-      "trustNet": 0
-    },
-    "6531": {
-      "foreignNet": 753,
-      "trustNet": -756
-    },
-    "4526": {
-      "foreignNet": 22,
-      "trustNet": 0
-    },
-    "2434": {
-      "foreignNet": 26,
-      "trustNet": 0
-    },
-    "2415": {
-      "foreignNet": 27,
-      "trustNet": 0
-    },
-    "2636": {
-      "foreignNet": 13,
-      "trustNet": 0
-    },
-    "3092": {
-      "foreignNet": 29,
-      "trustNet": 0
-    },
-    "2025": {
-      "foreignNet": 24,
-      "trustNet": 0
-    },
-    "6467": {
-      "foreignNet": 24,
-      "trustNet": 0
-    },
-    "1471": {
-      "foreignNet": 33,
-      "trustNet": 0
-    },
-    "2528": {
-      "foreignNet": 25,
-      "trustNet": -5
-    },
-    "6206": {
-      "foreignNet": -5,
-      "trustNet": 21
-    },
-    "3032": {
-      "foreignNet": 24,
-      "trustNet": 0
-    },
-    "2380": {
-      "foreignNet": 24,
-      "trustNet": 0
-    },
-    "2228": {
-      "foreignNet": 23,
-      "trustNet": 0
-    },
-    "5534": {
-      "foreignNet": 17,
-      "trustNet": 0
-    },
-    "3447": {
-      "foreignNet": 22,
-      "trustNet": 0
-    },
-    "1540": {
-      "foreignNet": 22,
-      "trustNet": 0
-    },
-    "2421": {
-      "foreignNet": -29,
-      "trustNet": 5
-    },
-    "8422": {
-      "foreignNet": 129,
-      "trustNet": 1
-    },
-    "6443": {
-      "foreignNet": 52,
-      "trustNet": 0
-    },
-    "2069": {
-      "foreignNet": 27,
-      "trustNet": 0
-    },
-    "5484": {
-      "foreignNet": 23,
-      "trustNet": 0
-    },
-    "4737": {
-      "foreignNet": 23,
-      "trustNet": 0
-    },
-    "2431": {
-      "foreignNet": 21,
-      "trustNet": 0
-    },
-    "6885": {
-      "foreignNet": 31,
-      "trustNet": 0
-    },
-    "2509": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "3229": {
-      "foreignNet": 20,
-      "trustNet": 0
-    },
-    "9917": {
-      "foreignNet": 62,
-      "trustNet": -44
-    },
-    "1531": {
-      "foreignNet": 17,
-      "trustNet": 0
-    },
-    "4764": {
-      "foreignNet": 14,
-      "trustNet": 0
-    },
-    "6753": {
-      "foreignNet": 16,
-      "trustNet": 0
-    },
-    "2483": {
-      "foreignNet": 20,
-      "trustNet": 0
-    },
-    "2103": {
-      "foreignNet": 34,
-      "trustNet": 0
-    },
-    "3515": {
-      "foreignNet": 9,
-      "trustNet": 0
-    },
-    "3057": {
-      "foreignNet": 16,
-      "trustNet": 0
-    },
-    "6658": {
-      "foreignNet": 16,
-      "trustNet": 0
-    },
-    "3376": {
-      "foreignNet": -57,
-      "trustNet": -1
-    },
-    "2237": {
-      "foreignNet": 19,
-      "trustNet": 0
-    },
-    "1614": {
-      "foreignNet": 18,
-      "trustNet": 0
-    },
-    "3545": {
-      "foreignNet": 10,
-      "trustNet": 0
-    },
-    "1718": {
-      "foreignNet": -158,
-      "trustNet": 0
-    },
-    "7722": {
-      "foreignNet": 14,
-      "trustNet": 0
-    },
-    "2612": {
-      "foreignNet": 13,
-      "trustNet": 0
-    },
-    "6426": {
-      "foreignNet": -91,
-      "trustNet": 90
-    },
-    "4771": {
-      "foreignNet": 16,
-      "trustNet": 0
-    },
-    "3042": {
-      "foreignNet": -163,
-      "trustNet": -114
-    },
-    "6558": {
-      "foreignNet": 19,
-      "trustNet": 0
-    },
-    "6183": {
-      "foreignNet": 14,
-      "trustNet": 0
-    },
-    "4108": {
-      "foreignNet": 9,
-      "trustNet": 0
-    },
-    "5288": {
-      "foreignNet": 14,
-      "trustNet": 0
-    },
-    "1337": {
-      "foreignNet": 12,
-      "trustNet": 0
-    },
-    "3652": {
-      "foreignNet": 8,
-      "trustNet": 0
-    },
-    "2923": {
-      "foreignNet": 13,
-      "trustNet": 0
-    },
-    "6796": {
-      "foreignNet": 11,
-      "trustNet": 0
-    },
-    "8463": {
-      "foreignNet": 11,
-      "trustNet": 0
-    },
-    "0051": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "3617": {
-      "foreignNet": 17,
-      "trustNet": 0
-    },
-    "3686": {
-      "foreignNet": 11,
-      "trustNet": 0
-    },
-    "3530": {
-      "foreignNet": 12,
-      "trustNet": 0
-    },
-    "3501": {
-      "foreignNet": 12,
-      "trustNet": 0
-    },
-    "6598": {
-      "foreignNet": 12,
-      "trustNet": 0
-    },
-    "1452": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "8462": {
-      "foreignNet": 7,
-      "trustNet": 0
-    },
-    "4952": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "6715": {
-      "foreignNet": 6,
-      "trustNet": 0
-    },
-    "6272": {
-      "foreignNet": 11,
-      "trustNet": 0
-    },
-    "8908": {
-      "foreignNet": 10,
-      "trustNet": 0
-    },
-    "9902": {
-      "foreignNet": 11,
-      "trustNet": 0
-    },
-    "4588": {
-      "foreignNet": 12,
-      "trustNet": 0
-    },
-    "6670": {
-      "foreignNet": -9,
-      "trustNet": 20
-    },
-    "2702": {
-      "foreignNet": 8,
-      "trustNet": 0
-    },
-    "2114": {
-      "foreignNet": 10,
-      "trustNet": 0
-    },
-    "1231": {
-      "foreignNet": 18,
-      "trustNet": 0
-    },
-    "7749": {
-      "foreignNet": 8,
-      "trustNet": 0
-    },
-    "6838": {
-      "foreignNet": 9,
-      "trustNet": 0
-    },
-    "3308": {
-      "foreignNet": 11,
-      "trustNet": 0
-    },
-    "4555": {
-      "foreignNet": 12,
-      "trustNet": 0
-    },
-    "3002": {
-      "foreignNet": 6,
-      "trustNet": 0
-    },
-    "9918": {
-      "foreignNet": 8,
-      "trustNet": 0
-    },
-    "9931": {
-      "foreignNet": 7,
-      "trustNet": 0
-    },
-    "1762": {
-      "foreignNet": 13,
-      "trustNet": 0
-    },
-    "2204": {
-      "foreignNet": 32,
-      "trustNet": -6
-    },
-    "3588": {
-      "foreignNet": 6,
-      "trustNet": 0
-    },
-    "6164": {
-      "foreignNet": 8,
-      "trustNet": 0
-    },
-    "2524": {
-      "foreignNet": 7,
-      "trustNet": 0
-    },
-    "2546": {
-      "foreignNet": 10,
-      "trustNet": 0
-    },
-    "8476": {
-      "foreignNet": 10,
-      "trustNet": 0
-    },
-    "6916": {
-      "foreignNet": 6,
-      "trustNet": 0
-    },
-    "3592": {
-      "foreignNet": -10,
-      "trustNet": 15
-    },
-    "7803": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "6591": {
-      "foreignNet": 6,
-      "trustNet": 0
-    },
-    "6192": {
-      "foreignNet": -55,
-      "trustNet": 62
-    },
-    "6901": {
-      "foreignNet": 22,
-      "trustNet": 0
-    },
-    "2929": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "2028": {
-      "foreignNet": 9,
-      "trustNet": 0
-    },
-    "1626": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "4414": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "6890": {
-      "foreignNet": 7,
-      "trustNet": 0
-    },
-    "5215": {
-      "foreignNet": 3,
-      "trustNet": 0
-    },
-    "6117": {
-      "foreignNet": 12,
-      "trustNet": 0
-    },
-    "2701": {
-      "foreignNet": 3,
-      "trustNet": 0
-    },
-    "7823": {
-      "foreignNet": 11,
-      "trustNet": 0
-    },
-    "2906": {
-      "foreignNet": 3,
-      "trustNet": 0
-    },
-    "2477": {
-      "foreignNet": -3,
-      "trustNet": -2
-    },
-    "9939": {
-      "foreignNet": 18,
-      "trustNet": 0
-    },
-    "8081": {
-      "foreignNet": -31,
-      "trustNet": 37
-    },
-    "9926": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "9955": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "1539": {
-      "foreignNet": 8,
-      "trustNet": 0
-    },
-    "1472": {
-      "foreignNet": 6,
-      "trustNet": 0
-    },
-    "2433": {
-      "foreignNet": 3,
-      "trustNet": 0
-    },
-    "2414": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "2373": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "3150": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "7818": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "8045": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "1786": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "2247": {
-      "foreignNet": 5,
-      "trustNet": -1
-    },
-    "2832": {
-      "foreignNet": 7,
-      "trustNet": -3
-    },
-    "1713": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "2020": {
-      "foreignNet": -29,
-      "trustNet": 0
-    },
-    "2062": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "2348": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "2423": {
-      "foreignNet": 7,
-      "trustNet": 0
-    },
-    "1752": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "1530": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "4439": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "3321": {
-      "foreignNet": -5,
-      "trustNet": 0
-    },
-    "1342": {
-      "foreignNet": 3,
-      "trustNet": 0
-    },
-    "8341": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "6908": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "6776": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "5525": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "6281": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "3557": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "4133": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "2008": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "1730": {
-      "foreignNet": 3,
-      "trustNet": 0
-    },
-    "8466": {
-      "foreignNet": 7,
-      "trustNet": 0
-    },
-    "6906": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "4572": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "2316": {
-      "foreignNet": -1159,
-      "trustNet": 1050
-    },
-    "4190": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "3528": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "1338": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "1456": {
-      "foreignNet": -10,
-      "trustNet": 0
-    },
-    "1615": {
-      "foreignNet": 3,
-      "trustNet": 0
-    },
-    "1203": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "6230": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "6794": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "6936": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "6581": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "8487": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "3416": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "1435": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "7780": {
-      "foreignNet": 18,
-      "trustNet": 0
-    },
-    "2816": {
-      "foreignNet": -18,
-      "trustNet": 0
-    },
-    "1516": {
-      "foreignNet": 3,
-      "trustNet": 0
-    },
-    "7732": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "1323": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "7705": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "2250": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "1341": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "2482": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "7760": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "6641": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "6655": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "6431": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "3025": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "2712": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "2496": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "3432": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "3164": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "1418": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "2115": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "1441": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "1454": {
-      "foreignNet": 5,
-      "trustNet": 0
-    },
-    "1512": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "1535": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "1726": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "8488": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "9928": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "1736": {
-      "foreignNet": -33,
-      "trustNet": 0
-    },
-    "1623": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "5906": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "2024": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "2911": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "3168": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "5546": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "6674": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "6918": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "6923": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "8367": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "1470": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "1587": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "1525": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "1339": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "1236": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "8481": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "9912": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "1233": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "3018": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "6807": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "6952": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "7631": {
-      "foreignNet": 6,
-      "trustNet": 0
-    },
-    "3356": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "0057": {
-      "foreignNet": -6,
-      "trustNet": 0
-    },
-    "5222": {
-      "foreignNet": -5,
-      "trustNet": 0
-    },
-    "1733": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "1817": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "1533": {
-      "foreignNet": 9,
-      "trustNet": 0
-    },
-    "1541": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "1432": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "1453": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "8467": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "9942": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "4195": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "4178": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "4560": {
-      "foreignNet": -5,
-      "trustNet": 0
-    },
-    "2939": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "2506": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "7835": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "6955": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "6666": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "6754": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "6722": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "9929": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "1256": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "3679": {
-      "foreignNet": -1,
-      "trustNet": -1
-    },
-    "6671": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "4766": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "6914": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "4930": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "2438": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "1413": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "4582": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "6934": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "6835": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "4999": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "6464": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "6201": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "6128": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "3494": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "2545": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "8940": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "9906": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "1438": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "1732": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "2450": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "2910": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "6579": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "6550": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "6928": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "7768": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "6283": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "4994": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "2904": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "4440": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "1439": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "1340": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "1235": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "1467": {
-      "foreignNet": -9,
-      "trustNet": 0
-    },
-    "1451": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "9937": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "9943": {
-      "foreignNet": -5,
-      "trustNet": 0
-    },
-    "8499": {
-      "foreignNet": 15,
-      "trustNet": -18
-    },
-    "8162": {
-      "foreignNet": 3,
-      "trustNet": 0
-    },
-    "1436": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "2430": {
-      "foreignNet": -5,
-      "trustNet": 0
-    },
-    "1475": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "1783": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "6799": {
-      "foreignNet": -6,
-      "trustNet": 0
-    },
-    "4545": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "4552": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "2901": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "6931": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "6645": {
-      "foreignNet": 3,
-      "trustNet": 0
-    },
-    "7736": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "7721": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "5244": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "1906": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "2012": {
-      "foreignNet": -10,
-      "trustNet": 0
-    },
-    "1468": {
-      "foreignNet": 0,
-      "trustNet": 0
-    },
-    "1225": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "1459": {
-      "foreignNet": -6,
-      "trustNet": 0
-    },
-    "6771": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "2540": {
-      "foreignNet": -57,
-      "trustNet": 0
-    },
-    "1417": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "1324": {
-      "foreignNet": -5,
-      "trustNet": 0
-    },
-    "1521": {
-      "foreignNet": -5,
-      "trustNet": 0
-    },
-    "1805": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "2239": {
-      "foreignNet": -6,
-      "trustNet": 0
-    },
-    "9944": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "2739": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "4438": {
-      "foreignNet": -12,
-      "trustNet": 0
-    },
-    "6969": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "3043": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "2429": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "1612": {
-      "foreignNet": 27,
-      "trustNet": 0
-    },
-    "2227": {
-      "foreignNet": -6,
-      "trustNet": 0
-    },
-    "8201": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "1308": {
-      "foreignNet": 6,
-      "trustNet": 0
-    },
-    "1410": {
-      "foreignNet": -5,
-      "trustNet": 0
-    },
-    "1725": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "6887": {
-      "foreignNet": -3,
-      "trustNet": 0
-    },
-    "5225": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "6552": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "3593": {
-      "foreignNet": -6,
-      "trustNet": 0
-    },
-    "2432": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "2444": {
-      "foreignNet": 4,
-      "trustNet": 0
-    },
-    "1447": {
-      "foreignNet": -9,
-      "trustNet": 0
-    },
-    "1537": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "1449": {
-      "foreignNet": -10,
-      "trustNet": 0
-    },
-    "2241": {
-      "foreignNet": -5,
-      "trustNet": 0
-    },
-    "6854": {
-      "foreignNet": 3,
-      "trustNet": 0
-    },
-    "3038": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "3266": {
-      "foreignNet": -9,
-      "trustNet": 0
-    },
-    "6573": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "4426": {
-      "foreignNet": -13,
-      "trustNet": 0
-    },
-    "2109": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "1474": {
-      "foreignNet": -10,
-      "trustNet": 0
-    },
-    "1776": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "1463": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "2642": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "8442": {
-      "foreignNet": -8,
-      "trustNet": -1
-    },
-    "2022": {
-      "foreignNet": -9,
-      "trustNet": 0
-    },
-    "2723": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "3257": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "6951": {
-      "foreignNet": -5,
-      "trustNet": 0
-    },
-    "6582": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "6792": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "7791": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "5007": {
-      "foreignNet": -10,
-      "trustNet": 0
-    },
-    "5538": {
-      "foreignNet": -9,
-      "trustNet": 0
-    },
-    "2013": {
-      "foreignNet": -9,
-      "trustNet": 0
-    },
-    "1445": {
-      "foreignNet": -7,
-      "trustNet": 0
-    },
-    "2530": {
-      "foreignNet": -4,
-      "trustNet": -6
-    },
-    "3605": {
-      "foreignNet": 5,
-      "trustNet": -10
-    },
-    "4569": {
-      "foreignNet": -9,
-      "trustNet": 0
-    },
-    "6225": {
-      "foreignNet": -9,
-      "trustNet": 0
-    },
-    "6924": {
-      "foreignNet": -10,
-      "trustNet": 0
-    },
-    "6625": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "1315": {
-      "foreignNet": -11,
-      "trustNet": 0
-    },
-    "6958": {
-      "foreignNet": -10,
-      "trustNet": 0
-    },
-    "2397": {
-      "foreignNet": -11,
-      "trustNet": 0
-    },
-    "6585": {
-      "foreignNet": -9,
-      "trustNet": 0
-    },
-    "4557": {
-      "foreignNet": -10,
-      "trustNet": 0
-    },
-    "4441": {
-      "foreignNet": -10,
-      "trustNet": 0
-    },
-    "1903": {
-      "foreignNet": -9,
-      "trustNet": 0
-    },
-    "6768": {
-      "foreignNet": -11,
-      "trustNet": 0
-    },
-    "6988": {
-      "foreignNet": -2,
-      "trustNet": 0
-    },
-    "6405": {
-      "foreignNet": -11,
-      "trustNet": 0
-    },
-    "1731": {
-      "foreignNet": -11,
-      "trustNet": 0
-    },
-    "1414": {
-      "foreignNet": -13,
-      "trustNet": 0
-    },
-    "1735": {
-      "foreignNet": -8,
-      "trustNet": 0
-    },
-    "2536": {
-      "foreignNet": -13,
-      "trustNet": 0
-    },
-    "5292": {
-      "foreignNet": -6,
-      "trustNet": 0
-    },
-    "6216": {
-      "foreignNet": -15,
-      "trustNet": 0
-    },
-    "1220": {
-      "foreignNet": -12,
-      "trustNet": 0
-    },
-    "2440": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "2248": {
-      "foreignNet": -12,
-      "trustNet": 0
-    },
-    "3130": {
-      "foreignNet": -12,
-      "trustNet": 0
-    },
-    "2017": {
-      "foreignNet": -14,
-      "trustNet": 0
-    },
-    "6606": {
-      "foreignNet": -6,
-      "trustNet": 0
-    },
-    "1232": {
-      "foreignNet": -16,
-      "trustNet": 0
-    },
-    "1526": {
-      "foreignNet": -13,
-      "trustNet": 0
-    },
-    "7867": {
-      "foreignNet": 1,
-      "trustNet": 0
-    },
-    "3296": {
-      "foreignNet": -12,
-      "trustNet": 0
-    },
-    "2014": {
-      "foreignNet": -21,
-      "trustNet": 0
-    },
-    "6451": {
-      "foreignNet": -15,
-      "trustNet": 0
-    },
-    "7750": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "5258": {
-      "foreignNet": -15,
-      "trustNet": 0
-    },
-    "1446": {
-      "foreignNet": -14,
-      "trustNet": 0
-    },
-    "2390": {
-      "foreignNet": -27,
-      "trustNet": 0
-    },
-    "6120": {
-      "foreignNet": -17,
-      "trustNet": 0
-    },
-    "6698": {
-      "foreignNet": -15,
-      "trustNet": 0
-    },
-    "3005": {
-      "foreignNet": -23,
-      "trustNet": -18
-    },
-    "1806": {
-      "foreignNet": -18,
-      "trustNet": 0
-    },
-    "3010": {
-      "foreignNet": -129,
-      "trustNet": 110
-    },
-    "5306": {
-      "foreignNet": -19,
-      "trustNet": 0
-    },
-    "2466": {
-      "foreignNet": -16,
-      "trustNet": 0
-    },
-    "3419": {
-      "foreignNet": -4,
-      "trustNet": 0
-    },
-    "1234": {
-      "foreignNet": -18,
-      "trustNet": 0
-    },
-    "6534": {
-      "foreignNet": -15,
-      "trustNet": 0
-    },
-    "2387": {
-      "foreignNet": -13,
-      "trustNet": -4
-    },
-    "2753": {
-      "foreignNet": -15,
-      "trustNet": -1
-    },
-    "5283": {
-      "foreignNet": -13,
-      "trustNet": 0
-    },
-    "9946": {
-      "foreignNet": -16,
-      "trustNet": 0
-    },
-    "7812": {
-      "foreignNet": -12,
-      "trustNet": 0
-    },
-    "9927": {
-      "foreignNet": -22,
-      "trustNet": 0
-    },
-    "2547": {
-      "foreignNet": -5,
-      "trustNet": -13
-    },
-    "2613": {
-      "foreignNet": -19,
-      "trustNet": 0
-    },
-    "2704": {
-      "foreignNet": -21,
-      "trustNet": 0
-    },
-    "3669": {
-      "foreignNet": -30,
-      "trustNet": 0
-    },
-    "2007": {
-      "foreignNet": -21,
-      "trustNet": 0
-    },
-    "5236": {
-      "foreignNet": -19,
-      "trustNet": 0
-    },
-    "3052": {
-      "foreignNet": -20,
-      "trustNet": 0
-    },
-    "3015": {
-      "foreignNet": -23,
-      "trustNet": 0
-    },
-    "8438": {
-      "foreignNet": -15,
-      "trustNet": 0
-    },
-    "1419": {
-      "foreignNet": -28,
-      "trustNet": 0
-    },
-    "4807": {
-      "foreignNet": -19,
-      "trustNet": 0
-    },
-    "8464": {
-      "foreignNet": -12,
-      "trustNet": -1
-    },
-    "7730": {
-      "foreignNet": -18,
-      "trustNet": 0
-    },
-    "1321": {
-      "foreignNet": -23,
-      "trustNet": 0
-    },
-    "6491": {
-      "foreignNet": -35,
-      "trustNet": 13
-    },
-    "7821": {
-      "foreignNet": -23,
-      "trustNet": 0
-    },
-    "5706": {
-      "foreignNet": -23,
-      "trustNet": 0
-    },
-    "4169": {
-      "foreignNet": -27,
-      "trustNet": 0
-    },
-    "1737": {
-      "foreignNet": -24,
-      "trustNet": 0
-    },
-    "2607": {
-      "foreignNet": -28,
-      "trustNet": 0
-    },
-    "1437": {
-      "foreignNet": -24,
-      "trustNet": 0
-    },
-    "3003": {
-      "foreignNet": -29,
-      "trustNet": 0
-    },
-    "6115": {
-      "foreignNet": -25,
-      "trustNet": 0
-    },
-    "6184": {
-      "foreignNet": -25,
-      "trustNet": 0
-    },
-    "4755": {
-      "foreignNet": -27,
-      "trustNet": 0
-    },
-    "4590": {
-      "foreignNet": -30,
-      "trustNet": 0
-    },
-    "5469": {
-      "foreignNet": -24,
-      "trustNet": 0
-    },
-    "4942": {
-      "foreignNet": -28,
-      "trustNet": 0
-    },
-    "6947": {
-      "foreignNet": -27,
-      "trustNet": 0
-    },
-    "2705": {
-      "foreignNet": -30,
-      "trustNet": 0
-    },
-    "6504": {
-      "foreignNet": -20,
-      "trustNet": 0
-    },
-    "1110": {
-      "foreignNet": -34,
-      "trustNet": 0
-    },
-    "6142": {
-      "foreignNet": -29,
-      "trustNet": 0
-    },
-    "4104": {
-      "foreignNet": -29,
-      "trustNet": 0
-    },
-    "2488": {
-      "foreignNet": -29,
-      "trustNet": 0
-    },
-    "1325": {
-      "foreignNet": -29,
-      "trustNet": 0
-    },
-    "6921": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "5607": {
-      "foreignNet": -51,
-      "trustNet": 0
-    },
-    "2497": {
-      "foreignNet": -30,
-      "trustNet": 0
-    },
-    "1307": {
-      "foreignNet": -23,
-      "trustNet": 0
-    },
-    "1466": {
-      "foreignNet": -25,
-      "trustNet": 0
-    },
-    "2762": {
-      "foreignNet": -31,
-      "trustNet": 0
-    },
-    "1219": {
-      "foreignNet": -33,
-      "trustNet": 0
-    },
-    "1604": {
-      "foreignNet": -30,
-      "trustNet": 0
-    },
-    "2420": {
-      "foreignNet": -26,
-      "trustNet": 0
-    },
-    "6166": {
-      "foreignNet": -25,
-      "trustNet": 0
-    },
-    "2605": {
-      "foreignNet": -27,
-      "trustNet": 0
-    },
-    "1568": {
-      "foreignNet": -32,
-      "trustNet": 0
-    },
-    "1506": {
-      "foreignNet": -27,
-      "trustNet": 0
-    },
-    "4934": {
-      "foreignNet": -32,
-      "trustNet": 0
-    },
-    "1457": {
-      "foreignNet": -36,
-      "trustNet": 0
-    },
-    "2514": {
-      "foreignNet": -43,
-      "trustNet": 0
-    },
-    "2616": {
-      "foreignNet": 32,
-      "trustNet": 0
-    },
-    "6790": {
-      "foreignNet": -33,
-      "trustNet": 0
-    },
-    "1558": {
-      "foreignNet": -30,
-      "trustNet": 0
-    },
-    "9935": {
-      "foreignNet": -37,
-      "trustNet": -3
-    },
-    "1720": {
-      "foreignNet": -38,
-      "trustNet": 0
-    },
-    "4736": {
-      "foreignNet": -35,
-      "trustNet": 0
-    },
-    "7740": {
-      "foreignNet": -39,
-      "trustNet": 0
-    },
-    "3716": {
-      "foreignNet": -39,
-      "trustNet": 0
-    },
-    "7689": {
-      "foreignNet": -27,
-      "trustNet": 0
-    },
-    "4935": {
-      "foreignNet": -35,
-      "trustNet": 0
-    },
-    "2107": {
-      "foreignNet": -35,
-      "trustNet": 0
-    },
-    "2537": {
-      "foreignNet": -43,
-      "trustNet": 0
-    },
-    "9930": {
-      "foreignNet": -39,
-      "trustNet": 0
-    },
-    "9103": {
-      "foreignNet": -39,
-      "trustNet": 0
-    },
-    "2032": {
-      "foreignNet": -40,
-      "trustNet": 0
-    },
-    "2630": {
-      "foreignNet": -15,
-      "trustNet": 0
-    },
-    "1582": {
-      "foreignNet": -38,
-      "trustNet": 0
-    },
-    "2748": {
-      "foreignNet": -41,
-      "trustNet": 0
-    },
-    "2849": {
-      "foreignNet": -53,
-      "trustNet": 0
-    },
-    "1522": {
-      "foreignNet": -49,
-      "trustNet": 0
-    },
-    "4142": {
-      "foreignNet": -43,
-      "trustNet": 0
-    },
-    "3346": {
-      "foreignNet": -44,
-      "trustNet": 0
-    },
-    "6965": {
-      "foreignNet": -40,
-      "trustNet": 0
-    },
-    "9908": {
-      "foreignNet": -45,
-      "trustNet": 0
-    },
-    "6831": {
-      "foreignNet": -44,
-      "trustNet": 0
-    },
-    "3058": {
-      "foreignNet": -45,
-      "trustNet": 0
-    },
-    "9911": {
-      "foreignNet": -46,
-      "trustNet": 1
-    },
-    "9905": {
-      "foreignNet": -47,
-      "trustNet": 0
-    },
-    "3044": {
-      "foreignNet": 178,
-      "trustNet": -412
-    },
-    "2314": {
-      "foreignNet": -48,
-      "trustNet": 0
-    },
-    "2459": {
-      "foreignNet": -49,
-      "trustNet": 0
-    },
-    "5515": {
-      "foreignNet": -54,
-      "trustNet": 0
-    },
-    "4551": {
-      "foreignNet": -68,
-      "trustNet": 0
-    },
-    "5519": {
-      "foreignNet": -48,
-      "trustNet": 0
-    },
-    "5531": {
-      "foreignNet": -55,
-      "trustNet": 0
-    },
-    "4137": {
-      "foreignNet": -53,
-      "trustNet": -1
-    },
-    "3703": {
-      "foreignNet": -38,
-      "trustNet": 0
-    },
-    "4583": {
-      "foreignNet": -57,
-      "trustNet": 0
-    },
-    "2462": {
-      "foreignNet": -53,
-      "trustNet": 0
-    },
-    "6743": {
-      "foreignNet": -71,
-      "trustNet": -2
-    },
-    "2364": {
-      "foreignNet": -65,
-      "trustNet": 0
-    },
-    "8114": {
-      "foreignNet": 66,
-      "trustNet": -127
-    },
-    "4967": {
-      "foreignNet": -117,
-      "trustNet": 70
-    },
-    "6605": {
-      "foreignNet": -61,
-      "trustNet": 0
-    },
-    "2377": {
-      "foreignNet": 122,
-      "trustNet": -185
-    },
-    "2258": {
-      "foreignNet": -45,
-      "trustNet": 0
-    },
-    "3705": {
-      "foreignNet": -67,
-      "trustNet": 0
-    },
-    "6024": {
-      "foreignNet": -65,
-      "trustNet": 0
-    },
-    "6277": {
-      "foreignNet": -58,
-      "trustNet": -2
-    },
-    "4564": {
-      "foreignNet": -70,
-      "trustNet": 0
-    },
-    "9924": {
-      "foreignNet": -61,
-      "trustNet": 0
-    },
-    "8411": {
-      "foreignNet": -1,
-      "trustNet": 0
-    },
-    "4164": {
-      "foreignNet": -70,
-      "trustNet": 0
-    },
-    "2442": {
-      "foreignNet": -60,
-      "trustNet": 0
-    },
-    "6944": {
-      "foreignNet": -67,
-      "trustNet": 0
-    },
-    "4119": {
-      "foreignNet": -71,
-      "trustNet": 0
-    },
-    "9910": {
-      "foreignNet": -26,
-      "trustNet": -7
-    },
-    "6657": {
-      "foreignNet": -69,
-      "trustNet": 0
-    },
-    "6197": {
-      "foreignNet": -78,
-      "trustNet": 0
-    },
-    "4155": {
-      "foreignNet": -96,
-      "trustNet": 0
-    },
-    "1109": {
-      "foreignNet": -73,
-      "trustNet": 0
-    },
-    "4536": {
-      "foreignNet": -77,
-      "trustNet": 0
-    },
-    "1532": {
-      "foreignNet": -75,
-      "trustNet": 0
-    },
-    "2505": {
-      "foreignNet": -78,
-      "trustNet": 0
-    },
-    "1712": {
-      "foreignNet": -73,
-      "trustNet": -5
-    },
-    "2617": {
-      "foreignNet": -77,
-      "trustNet": 0
-    },
-    "1707": {
-      "foreignNet": -82,
-      "trustNet": 0
-    },
-    "3008": {
-      "foreignNet": -29,
-      "trustNet": -108
-    },
-    "3665": {
-      "foreignNet": -776,
-      "trustNet": 672
-    },
-    "1442": {
-      "foreignNet": -87,
-      "trustNet": 0
-    },
-    "6409": {
-      "foreignNet": 77,
-      "trustNet": -163
-    },
-    "5907": {
-      "foreignNet": -86,
-      "trustNet": 0
-    },
-    "1527": {
-      "foreignNet": -87,
-      "trustNet": 0
-    },
-    "4746": {
-      "foreignNet": -85,
-      "trustNet": 0
-    },
-    "2727": {
-      "foreignNet": -88,
-      "trustNet": 0
-    },
-    "2351": {
-      "foreignNet": -85,
-      "trustNet": 0
-    },
-    "2029": {
-      "foreignNet": -90,
-      "trustNet": 0
-    },
-    "6213": {
-      "foreignNet": 931,
-      "trustNet": -1241
-    },
-    "2637": {
-      "foreignNet": -109,
-      "trustNet": -2
-    },
-    "1473": {
-      "foreignNet": -92,
-      "trustNet": 0
-    },
-    "6136": {
-      "foreignNet": -80,
-      "trustNet": 0
-    },
-    "4961": {
-      "foreignNet": -32,
-      "trustNet": -59
-    },
-    "3533": {
-      "foreignNet": -109,
-      "trustNet": -2
-    },
-    "2460": {
-      "foreignNet": -95,
-      "trustNet": 0
-    },
-    "1590": {
-      "foreignNet": 152,
-      "trustNet": -256
-    },
-    "2211": {
-      "foreignNet": -95,
-      "trustNet": 0
-    },
-    "3024": {
-      "foreignNet": -106,
-      "trustNet": 0
-    },
-    "2706": {
-      "foreignNet": -107,
-      "trustNet": 0
-    },
-    "2206": {
-      "foreignNet": -113,
-      "trustNet": 2
-    },
-    "5533": {
-      "foreignNet": -122,
-      "trustNet": 0
-    },
-    "2243": {
-      "foreignNet": -102,
-      "trustNet": 0
-    },
-    "0053": {
-      "foreignNet": 2,
-      "trustNet": 0
-    },
-    "2611": {
-      "foreignNet": -119,
-      "trustNet": 0
-    },
-    "2108": {
-      "foreignNet": -120,
-      "trustNet": 0
-    },
-    "3550": {
-      "foreignNet": -112,
-      "trustNet": 0
-    },
-    "1536": {
-      "foreignNet": -102,
-      "trustNet": 0
-    },
-    "1309": {
-      "foreignNet": -79,
-      "trustNet": 0
-    },
-    "7795": {
-      "foreignNet": -114,
-      "trustNet": 0
-    },
-    "2059": {
-      "foreignNet": -183,
-      "trustNet": 59
-    },
-    "6962": {
-      "foreignNet": -123,
-      "trustNet": 0
-    },
-    "2608": {
-      "foreignNet": -125,
-      "trustNet": 0
-    },
-    "1517": {
-      "foreignNet": -120,
-      "trustNet": 0
-    },
-    "9925": {
-      "foreignNet": -109,
-      "trustNet": 0
-    },
-    "2908": {
-      "foreignNet": -127,
-      "trustNet": 0
-    },
-    "6873": {
-      "foreignNet": -208,
-      "trustNet": 0
-    },
-    "2102": {
-      "foreignNet": -130,
-      "trustNet": 0
-    },
-    "4770": {
-      "foreignNet": -139,
-      "trustNet": 0
-    },
-    "9921": {
-      "foreignNet": -116,
-      "trustNet": 0
-    },
-    "5522": {
-      "foreignNet": -130,
-      "trustNet": -3
-    },
-    "1611": {
-      "foreignNet": -134,
-      "trustNet": 0
-    },
-    "1702": {
-      "foreignNet": -130,
-      "trustNet": 0
-    },
-    "1104": {
-      "foreignNet": -125,
-      "trustNet": 2
-    },
-    "6415": {
-      "foreignNet": -148,
-      "trustNet": 0
-    },
-    "2882": {
-      "foreignNet": 24853,
-      "trustNet": -24672
-    },
-    "1723": {
-      "foreignNet": -173,
-      "trustNet": 0
-    },
-    "3443": {
-      "foreignNet": -107,
-      "trustNet": 2
-    },
-    "1734": {
-      "foreignNet": -131,
-      "trustNet": 0
-    },
-    "2520": {
-      "foreignNet": -161,
-      "trustNet": 0
-    },
-    "4532": {
-      "foreignNet": -126,
-      "trustNet": -6
-    },
-    "2015": {
-      "foreignNet": -142,
-      "trustNet": -38
-    },
-    "3653": {
-      "foreignNet": -185,
-      "trustNet": 7
-    },
-    "3050": {
-      "foreignNet": -152,
-      "trustNet": 0
-    },
-    "3056": {
-      "foreignNet": -191,
-      "trustNet": 0
-    },
-    "1103": {
-      "foreignNet": -158,
-      "trustNet": 0
-    },
-    "1460": {
-      "foreignNet": -159,
-      "trustNet": 0
-    },
-    "3011": {
-      "foreignNet": -155,
-      "trustNet": 0
-    },
-    "2852": {
-      "foreignNet": -157,
-      "trustNet": 0
-    },
-    "1905": {
-      "foreignNet": -74,
-      "trustNet": 0
-    },
-    "8021": {
-      "foreignNet": -54,
-      "trustNet": -131
-    },
-    "2516": {
-      "foreignNet": -167,
-      "trustNet": 0
-    },
-    "6862": {
-      "foreignNet": -174,
-      "trustNet": 0
-    },
-    "4938": {
-      "foreignNet": -702,
-      "trustNet": 505
-    },
-    "6152": {
-      "foreignNet": -141,
-      "trustNet": 0
-    },
-    "3504": {
-      "foreignNet": -195,
-      "trustNet": 0
-    },
-    "2362": {
-      "foreignNet": -191,
-      "trustNet": 0
-    },
-    "1773": {
-      "foreignNet": -226,
-      "trustNet": 1
-    },
-    "6589": {
-      "foreignNet": -200,
-      "trustNet": 0
-    },
-    "1455": {
-      "foreignNet": -193,
-      "trustNet": 0
-    },
-    "8016": {
-      "foreignNet": -280,
-      "trustNet": 106
-    },
-    "1560": {
-      "foreignNet": -783,
-      "trustNet": 555
-    },
-    "2707": {
-      "foreignNet": -192,
-      "trustNet": 0
-    },
-    "2201": {
-      "foreignNet": -168,
-      "trustNet": 1
-    },
-    "2538": {
-      "foreignNet": -206,
-      "trustNet": 0
-    },
-    "2033": {
-      "foreignNet": -206,
-      "trustNet": 0
-    },
-    "1598": {
-      "foreignNet": -206,
-      "trustNet": 0
-    },
-    "2511": {
-      "foreignNet": -225,
-      "trustNet": 0
-    },
-    "6869": {
-      "foreignNet": -208,
-      "trustNet": 0
-    },
-    "2836": {
-      "foreignNet": -178,
-      "trustNet": 0
-    },
-    "3138": {
-      "foreignNet": -216,
-      "trustNet": 0
-    },
-    "6592": {
-      "foreignNet": -182,
-      "trustNet": 0
-    },
-    "9940": {
-      "foreignNet": -219,
-      "trustNet": 0
-    },
-    "6414": {
-      "foreignNet": -53,
-      "trustNet": -173
-    },
-    "1789": {
-      "foreignNet": -226,
-      "trustNet": 0
-    },
-    "9958": {
-      "foreignNet": -192,
-      "trustNet": 0
-    },
-    "2527": {
-      "foreignNet": -213,
-      "trustNet": 0
-    },
-    "6285": {
-      "foreignNet": -3758,
-      "trustNet": 3687
-    },
-    "9914": {
-      "foreignNet": -238,
-      "trustNet": 0
-    },
-    "2360": {
-      "foreignNet": -260,
-      "trustNet": 137
-    },
-    "1215": {
-      "foreignNet": -242,
-      "trustNet": 0
-    },
-    "3016": {
-      "foreignNet": -255,
-      "trustNet": 0
-    },
-    "1312": {
-      "foreignNet": -466,
-      "trustNet": 0
-    },
-    "6165": {
-      "foreignNet": -199,
-      "trustNet": 0
-    },
-    "1310": {
-      "foreignNet": -266,
-      "trustNet": 0
-    },
-    "2393": {
-      "foreignNet": -34,
-      "trustNet": -248
-    },
-    "1108": {
-      "foreignNet": -270,
-      "trustNet": 0
-    },
-    "6412": {
-      "foreignNet": -321,
-      "trustNet": -1
-    },
-    "2534": {
-      "foreignNet": -261,
-      "trustNet": 0
-    },
-    "2357": {
-      "foreignNet": 982,
-      "trustNet": -1257
-    },
-    "2614": {
-      "foreignNet": -261,
-      "trustNet": 0
-    },
-    "2504": {
-      "foreignNet": -247,
-      "trustNet": -13
-    },
-    "8926": {
-      "foreignNet": -268,
-      "trustNet": 1
-    },
-    "2913": {
-      "foreignNet": -291,
-      "trustNet": 0
-    },
-    "2609": {
-      "foreignNet": -251,
-      "trustNet": -28
-    },
-    "1201": {
-      "foreignNet": -313,
-      "trustNet": 0
-    },
-    "1608": {
-      "foreignNet": -312,
-      "trustNet": 0
-    },
-    "1319": {
-      "foreignNet": -341,
-      "trustNet": 1
-    },
-    "2912": {
-      "foreignNet": 924,
-      "trustNet": -1202
-    },
-    "2905": {
-      "foreignNet": -298,
-      "trustNet": 0
-    },
-    "1227": {
-      "foreignNet": -331,
-      "trustNet": 0
-    },
-    "3706": {
-      "foreignNet": -306,
-      "trustNet": -18
-    },
-    "4306": {
-      "foreignNet": -339,
-      "trustNet": 0
-    },
-    "1440": {
-      "foreignNet": -339,
-      "trustNet": 0
-    },
-    "9945": {
-      "foreignNet": -184,
-      "trustNet": -8
-    },
-    "1904": {
-      "foreignNet": -312,
-      "trustNet": 0
-    },
-    "2491": {
-      "foreignNet": -349,
-      "trustNet": 0
-    },
-    "1218": {
-      "foreignNet": -368,
-      "trustNet": 0
-    },
-    "1210": {
-      "foreignNet": -378,
-      "trustNet": 2
-    },
-    "2501": {
-      "foreignNet": -367,
-      "trustNet": 0
-    },
-    "3532": {
-      "foreignNet": 267,
-      "trustNet": -345
-    },
-    "8996": {
-      "foreignNet": -442,
-      "trustNet": 34
-    },
-    "6994": {
-      "foreignNet": -420,
-      "trustNet": 0
-    },
-    "2601": {
-      "foreignNet": -437,
-      "trustNet": 0
-    },
-    "2106": {
-      "foreignNet": -417,
-      "trustNet": 0
-    },
-    "2458": {
-      "foreignNet": -340,
-      "trustNet": -90
-    },
-    "2356": {
-      "foreignNet": 6393,
-      "trustNet": -6875
-    },
-    "3036": {
-      "foreignNet": 1234,
-      "trustNet": -1843
-    },
-    "1216": {
-      "foreignNet": -7622,
-      "trustNet": 7031
-    },
-    "1710": {
-      "foreignNet": -475,
-      "trustNet": 0
-    },
-    "9934": {
-      "foreignNet": -501,
-      "trustNet": 0
-    },
-    "9941": {
-      "foreignNet": -462,
-      "trustNet": 0
-    },
-    "2515": {
-      "foreignNet": -552,
-      "trustNet": 0
-    },
-    "1524": {
-      "foreignNet": -496,
-      "trustNet": 0
-    },
-    "2606": {
-      "foreignNet": -332,
-      "trustNet": -228
-    },
-    "1313": {
-      "foreignNet": -567,
-      "trustNet": 0
-    },
-    "2104": {
-      "foreignNet": -461,
-      "trustNet": 0
-    },
-    "2897": {
-      "foreignNet": -507,
-      "trustNet": 0
-    },
-    "4763": {
-      "foreignNet": -564,
-      "trustNet": -11
-    },
-    "9907": {
-      "foreignNet": -581,
-      "trustNet": -16
-    },
-    "1217": {
-      "foreignNet": -617,
-      "trustNet": 0
-    },
-    "6669": {
-      "foreignNet": -1018,
-      "trustNet": 444
-    },
-    "2915": {
-      "foreignNet": -639,
-      "trustNet": 0
-    },
-    "6005": {
-      "foreignNet": -672,
-      "trustNet": 0
-    },
-    "2006": {
-      "foreignNet": -800,
-      "trustNet": 85
-    },
-    "2903": {
-      "foreignNet": -712,
-      "trustNet": 0
-    },
-    "2838": {
-      "foreignNet": -590,
-      "trustNet": 0
-    },
-    "2485": {
-      "foreignNet": -715,
-      "trustNet": 0
-    },
-    "2340": {
-      "foreignNet": -765,
-      "trustNet": 0
-    },
-    "1907": {
-      "foreignNet": -798,
-      "trustNet": 3
-    },
-    "8112": {
-      "foreignNet": -54,
-      "trustNet": -816
-    },
-    "1714": {
-      "foreignNet": -851,
-      "trustNet": 0
-    },
-    "3026": {
-      "foreignNet": 565,
-      "trustNet": -1400
-    },
-    "2385": {
-      "foreignNet": -958,
-      "trustNet": 1
-    },
-    "2345": {
-      "foreignNet": -2363,
-      "trustNet": 1362
-    },
-    "9904": {
-      "foreignNet": -952,
-      "trustNet": -36
-    },
-    "1434": {
-      "foreignNet": -1100,
-      "trustNet": 2
-    },
-    "2474": {
-      "foreignNet": -681,
-      "trustNet": -406
-    },
-    "2383": {
-      "foreignNet": -1755,
-      "trustNet": 492
-    },
-    "2382": {
-      "foreignNet": -30,
-      "trustNet": -1409
-    },
-    "1708": {
-      "foreignNet": -1353,
-      "trustNet": 0
-    },
-    "2308": {
-      "foreignNet": -1452,
-      "trustNet": 100
-    },
-    "2376": {
-      "foreignNet": 352,
-      "trustNet": -1441
-    },
-    "1722": {
-      "foreignNet": -1446,
-      "trustNet": 1
-    },
-    "2457": {
-      "foreignNet": -1482,
-      "trustNet": 0
-    },
-    "1909": {
-      "foreignNet": -1463,
-      "trustNet": 0
-    },
-    "2023": {
-      "foreignNet": -1813,
-      "trustNet": 2
-    },
-    "8046": {
-      "foreignNet": 562,
-      "trustNet": -2399
-    },
-    "3702": {
-      "foreignNet": -1900,
-      "trustNet": -17
-    },
-    "2105": {
-      "foreignNet": -1889,
-      "trustNet": -48
-    },
-    "0055": {
-      "foreignNet": -21,
-      "trustNet": 0
-    },
-    "3701": {
-      "foreignNet": -2153,
-      "trustNet": 0
-    },
-    "1402": {
-      "foreignNet": -2774,
-      "trustNet": -306
-    },
-    "2881": {
-      "foreignNet": 5048,
-      "trustNet": -8197
-    },
-    "1314": {
-      "foreignNet": -3442,
-      "trustNet": 0
-    },
-    "2845": {
-      "foreignNet": -3872,
-      "trustNet": 0
-    },
-    "2633": {
-      "foreignNet": -4022,
-      "trustNet": -61
-    },
-    "2812": {
-      "foreignNet": -4340,
-      "trustNet": 0
-    },
-    "2801": {
-      "foreignNet": -4238,
-      "trustNet": -717
-    },
-    "2889": {
-      "foreignNet": -4839,
-      "trustNet": 0
-    },
-    "1102": {
-      "foreignNet": -5405,
-      "trustNet": -27
-    },
-    "2892": {
-      "foreignNet": -42663,
-      "trustNet": 36880
-    },
-    "2834": {
-      "foreignNet": -6296,
-      "trustNet": 0
-    },
-    "2887": {
-      "foreignNet": 12447,
-      "trustNet": -21316
-    },
-    "5871": {
-      "foreignNet": 5038,
-      "trustNet": -13318
-    },
-    "0056": {
-      "foreignNet": -2012,
-      "trustNet": 2426
-    },
-    "2891": {
-      "foreignNet": 14795,
-      "trustNet": -25158
-    },
-    "2884": {
-      "foreignNet": -10079,
-      "trustNet": -555
-    },
-    "2324": {
-      "foreignNet": -11036,
-      "trustNet": 3
-    },
-    "2890": {
-      "foreignNet": -51165,
-      "trustNet": 38898
-    },
-    "2615": {
-      "foreignNet": -13406,
-      "trustNet": -151
     }
   }
 }
