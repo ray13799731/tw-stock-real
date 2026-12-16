@@ -1,41 +1,50 @@
-name: 每日盤後真實市場數據更新排程
+name: Daily Taiwan Stock Market Data Update
 
 on:
   schedule:
-    # 台灣時間 (UTC+8) 週一至週五 16:30 執行 (對應 UTC 08:30)
-    - cron: '30 8 * * 1-5'
-  workflow_dispatch: # 支援在 GitHub 介面上手動一鍵執行
+    # UTC 08:00 = 台灣時間 (UTC+8) 下午 16:00（週一至週五）
+    # 避開 15:00~15:30 櫃買與開放平台同步延遲，確保抓取當日最新法人與收盤數據
+    - cron: '0 8 * * 1-5'
+  
+  # 允許在 GitHub Actions 頁面隨時點擊「Run workflow」手動立即更新
+  workflow_dispatch:
 
+# 賦予工作流程寫入儲存庫的權限，以自動更新 JSON 數據檔
 permissions:
   contents: write
 
 jobs:
-  build-and-update:
+  update-market-data:
     runs-on: ubuntu-latest
+
     steps:
-      - name: 簽出專案代碼
+      - name: 1. 檢出儲存庫最新程式碼與歷史快取
         uses: actions/checkout@v4
 
-      - name: 設定 Python 3.11 環境
+      - name: 2. 設定 Python 3.11 執行環境
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+          cache: 'pip'
 
-      - name: 安裝量化依賴套件
+      - name: 3. 安裝必要套件 (requests, pandas, yfinance)
         run: |
           python -m pip install --upgrade pip
           pip install requests pandas yfinance
 
-      - name: 執行全市場 100% 真實數據整合腳本
+      - name: 4. 執行全市場量價籌碼與技術指標計算腳本
         run: |
           python update_market.py
 
-      - name: 提交並推送最新數據與籌碼歷史快取
+      - name: 5. 自動提交並推送最新數據至 GitHub
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          # 納入三大法人快取與集保大戶快取
-          [ -f market_stocks.json ] && git add market_stocks.json
-          [ -f chips_history.json ] && git add chips_history.json
-          [ -f holders_history.json ] && git add holders_history.json
-          git diff --staged --quiet || (git commit -m "自動更新: 盤後全市場真實量價、籌碼與集保大戶歷史快取 [skip ci]" && git push)
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add market_stocks.json chips_history.json holders_history.json
+          # 僅在資料有實際變動時才執行 commit，避免無意義空提交
+          if ! git diff --staged --quiet; then
+            git commit -m "Auto-update TW stock market data ($(TZ='Asia/Taipei' date +'%Y-%m-%d %H:%M'))"
+            git push
+          else
+            echo "今日資料無變動（可能為休市日），略過 Commit。"
+          fi
