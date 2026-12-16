@@ -329,7 +329,7 @@
           }
         } catch (e) {}
 
-        const response = await fetch('./market_stocks.json');
+        const response = await fetch('./market_stocks.json?t=' + Date.now());
         if (!response.ok) throw new Error("JSON not found");
         rawMarketData = await response.json();
         
