@@ -448,10 +448,10 @@ def fetch_financial_metrics():
     return pe_dict, eps_dict
 
 # -------------------------------------------------------------------------
-# 6. yfinance 批次下載真實日 K 線 (MA20, MA60, 20日均量, MACD 12-26-9, KD 9-3-3)
+# 6. yfinance 批次下載真實日 K 線 (MA20, MA60, MACD, KD, 風報比 R/R)
 # -------------------------------------------------------------------------
 def fetch_real_kline_technicals(quotes):
-    print("\n[yfinance] 開始批次下載真實歷史日 K 線並計算 MACD 與 KD...")
+    print("\n[yfinance] 開始批次下載真實歷史日 K 線並計算 MACD、KD 與風報比...")
     results = {}
 
     ticker_map = {f"{c}{'.TW' if item['market']=='上市' else '.TWO'}": c for c, item in quotes.items()}
@@ -517,6 +517,27 @@ def fetch_real_kline_technicals(quotes):
                     ma20_prev20 = float(ma20_s.iloc[-21]) if len(ma20_s) >= 21 and pd.notnull(ma20_s.iloc[-21]) else cur_ma20
                     cur_ma20_vol = int(ma20_vol_s.iloc[-1] // 1000) if pd.notnull(ma20_vol_s.iloc[-1]) else 100
 
+                    # 3. 風報比 (Risk-Reward Ratio) 結構法計算
+                    high_60 = float(highs.tail(60).max())
+                    low_10 = float(lows.tail(10).min())
+
+                    # 支撐價：取 MA20 與近 10 日低點中較高者（但若 MA20 >= 收盤價，退回取近 10 日低點）
+                    if cur_ma20 < cur_close and low_10 < cur_close:
+                        support_price = max(cur_ma20, low_10)
+                    elif low_10 < cur_close:
+                        support_price = low_10
+                    else:
+                        support_price = round(cur_close * 0.93, 2)
+
+                    is_breakout_60 = bool(cur_close >= high_60 * 0.999)
+                    reward = max(0.0, high_60 - cur_close)
+                    risk = max(0.01, cur_close - support_price)
+
+                    if is_breakout_60:
+                        risk_reward = 9.99  # 排序時讓突破新高排在最前
+                    else:
+                        risk_reward = round(min(9.9, reward / risk), 2)
+
                     results[code] = {
                         "klineOpen": round(cur_open, 2),
                         "ma20": round(cur_ma20, 2),
@@ -530,7 +551,11 @@ def fetch_real_kline_technicals(quotes):
                         "k9": cur_k,
                         "d9": cur_d,
                         "k9Prev": prev_k,
-                        "d9Prev": prev_d
+                        "d9Prev": prev_d,
+                        "targetPrice": round(high_60, 2),
+                        "supportPrice": round(support_price, 2),
+                        "riskReward": risk_reward,
+                        "isBreakout60": is_breakout_60
                     }
                 except Exception:
                     continue
@@ -538,7 +563,7 @@ def fetch_real_kline_technicals(quotes):
             print(f"批次異常: {e}")
             time.sleep(1)
 
-    print(f"歷史技術指標、MACD 與 KD 計算完畢，成功數: {len(results)} 檔\n")
+    print(f"歷史技術指標、MACD、KD 與風報比計算完畢，成功數: {len(results)} 檔\n")
     return results
 
 def main():
@@ -584,7 +609,8 @@ def main():
             "ma20": price, "ma60": price, "ma20_prev20": price,
             "ma20Vol": max(50, vol), "isPriceGtMa20GtMa60": False, "isMa20Rising": False,
             "macdHist": 0.0, "macdHistPrev": 0.0,
-            "k9": 50.0, "d9": 50.0, "k9Prev": 50.0, "d9Prev": 50.0
+            "k9": 50.0, "d9": 50.0, "k9Prev": 50.0, "d9Prev": 50.0,
+            "targetPrice": price, "supportPrice": price, "riskReward": 0.0, "isBreakout60": False
         })
         
         open_price = float(q.get('openPrice', 0))
@@ -629,6 +655,10 @@ def main():
             "d9": t.get('d9', 50.0),
             "k9Prev": t.get('k9Prev', 50.0),
             "d9Prev": t.get('d9Prev', 50.0),
+            "targetPrice": t.get('targetPrice', price),
+            "supportPrice": t.get('supportPrice', price),
+            "riskReward": t.get('riskReward', 0.0),
+            "isBreakout60": t.get('isBreakout60', False),
             "yesterdayVol": vol,
             "ma20Vol": t['ma20Vol'],
             "volumeRatio": vol_ratio,
