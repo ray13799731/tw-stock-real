@@ -27,7 +27,7 @@
             <h1 class="text-xl font-bold tracking-tight text-white">台股全市場 100% 真實量價籌碼選股系統</h1>
             <span class="text-xs bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-2 py-0.5 rounded-full font-mono">100% 真實資料庫</span>
           </div>
-          <p class="text-xs text-slate-400">官方三大法人日報・外資與投信連買・TDCC 集保千張大戶・MACD (12,26,9) 與 KD (9,3,3) 動能選股</p>
+          <p class="text-xs text-slate-400">官方三大法人日報・外資與投信連買・TDCC 集保千張大戶・MACD / KD / 風報比 (R/R)</p>
         </div>
       </div>
 
@@ -46,7 +46,7 @@
 
   <main class="max-w-7xl mx-auto px-6 py-6 space-y-6">
 
-    <!-- 策略控制看板 (7 欄配置，含條件一～條件四、昨日漲停、我的自選、個股查詢) -->
+    <!-- 策略控制看板 (7 欄配置) -->
     <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-7 gap-3">
       <!-- 條件一：主力土洋雙買鎖碼 -->
       <div class="p-3 rounded-2xl bg-slate-900 border border-slate-800 flex flex-col justify-between space-y-2.5">
@@ -177,7 +177,6 @@
               <th class="py-3 px-3 text-emerald-400 font-semibold cursor-pointer hover:text-emerald-300" onclick="sortBy('eps4Q')">近4季累計EPS > 0 <i class="fa-solid fa-sort ml-1"></i></th>
               <th class="py-3 px-3 cursor-pointer hover:text-cyan-300 text-cyan-400" onclick="sortBy('bias20')">月線乖離 (Bias) <i class="fa-solid fa-sort ml-1"></i></th>
               <th class="py-3 px-3 cursor-pointer hover:text-amber-300 text-amber-400" onclick="sortBy('macdHist')">MACD 柱狀圖 <i class="fa-solid fa-sort ml-1"></i></th>
-              <!-- 新增 KD 欄位（放在 MACD 旁邊） -->
               <th class="py-3 px-3 cursor-pointer hover:text-violet-300 text-violet-400" onclick="sortBy('k9')">KD (9,3,3) <i class="fa-solid fa-sort ml-1"></i></th>
               <th class="py-3 px-3 cursor-pointer hover:text-white" onclick="sortBy('volumeRatio')">量比 (昨日/MA20) <i class="fa-solid fa-sort ml-1"></i></th>
               <th class="py-3 px-3 cursor-pointer hover:text-white" onclick="sortBy('yesterdayVol')">昨日量 (張) <i class="fa-solid fa-sort ml-1"></i></th>
@@ -186,6 +185,8 @@
               <th class="py-3 px-3 cursor-pointer hover:text-white text-indigo-300 font-semibold" onclick="sortBy('trustStreak')">投信連買 <i class="fa-solid fa-sort ml-1"></i></th>
               <th class="py-3 px-3 cursor-pointer hover:text-white text-fuchsia-300 font-semibold" onclick="sortBy('bigHolderRatio')">大戶人數及持股比例 <i class="fa-solid fa-sort ml-1"></i></th>
               <th class="py-3 px-3 cursor-pointer hover:text-white text-indigo-300 font-semibold" onclick="sortBy('bigHolderDiff')">TDCC大戶連增 (增減量) <i class="fa-solid fa-sort ml-1"></i></th>
+              <!-- 新增風報比欄位（最後一欄） -->
+              <th class="py-3 px-3 cursor-pointer hover:text-teal-300 text-teal-400 font-semibold" onclick="sortBy('riskReward')" title="公式：(60日高點 - 收盤價) ÷ (收盤價 - 支撐價)">風報比 (R/R) <i class="fa-solid fa-sort ml-1"></i></th>
             </tr>
           </thead>
           <tbody id="table-body" class="divide-y divide-slate-800/60 font-mono">
@@ -279,7 +280,7 @@
       chips: false,
       vol: false,
       tech: false,
-      macdkd: false, // 條件四：MACD 動能轉強 + KD 黃金交叉
+      macdkd: false,
       limitup: false,
       watchlist: false
     };
@@ -329,6 +330,7 @@
           }
         } catch (e) {}
 
+        // 加上時間戳記防止瀏覽器讀取舊快取
         const response = await fetch('./market_stocks.json?t=' + Date.now());
         if (!response.ok) throw new Error("JSON not found");
         rawMarketData = await response.json();
@@ -382,6 +384,11 @@
         item.k9Prev = parseFloat(item.k9Prev) || item.k9;
         item.d9Prev = parseFloat(item.d9Prev) || item.d9;
 
+        item.targetPrice = parseFloat(item.targetPrice) || item.price;
+        item.supportPrice = parseFloat(item.supportPrice) || item.price;
+        item.riskReward = parseFloat(item.riskReward) || 0.0;
+        item.isBreakout60 = Boolean(item.isBreakout60);
+
         if (item.ma20 > 0) {
           item.bias20 = parseFloat((((item.price - item.ma20) / item.ma20) * 100).toFixed(2));
         } else {
@@ -410,11 +417,9 @@
           if (query.length >= 4 && matchCode) return true;
         }
 
-        // 共用判斷：股價上漲 且 收盤價大於開盤價 (實體紅K)
         const isUpToday = (stock.changeRate > 0 || stock.change > 0);
         const isSolidRedK = isUpToday && (stock.price > stock.openPrice);
 
-        // 條件一：主力土洋雙買鎖碼 (投信連買 >= 1 日)
         if (filters.chips) {
           const passTrustStreak = (stock.trustStreak >= 1);
           const passDualBuy = (stock.foreignNet3d > 0 && stock.trustNet3d > 0);
@@ -425,7 +430,6 @@
           }
         }
 
-        // 條件二：帶量實體紅K突破 (量增門檻 >= 1.39 且 股價上漲且收盤價 > 開盤價)
         if (filters.vol) {
           const volRatio = parseFloat(stock.volumeRatio) || 0;
           if (volRatio < 1.39 || !isSolidRedK) {
@@ -433,7 +437,6 @@
           }
         }
 
-        // 條件三：均線多頭起漲點 (乖離率 <= 8% 且 股價上漲且收盤價 > 開盤價)
         if (filters.tech) {
           const isBiasSafe = (stock.bias20 > 0 && stock.bias20 <= 8.0);
           const isTrendBullish = (stock.isPriceGtMa20GtMa60 && stock.isMa20Rising);
@@ -443,11 +446,6 @@
           }
         }
 
-        // 條件四：【MACD 動能轉強 + KD 黃金交叉】
-        // (1) MACD 動能轉強: 柱狀圖比前日擴大且 >= -0.15
-        // (2) KD 黃金交叉: 今日 K9 > D9 且 前日 K9 <= D9
-        // (3) KD 位階防追高: K9 < 65
-        // (4) 股價上漲且收盤價大於開盤價
         if (filters.macdkd) {
           const isMacdStrengthening = (stock.macdHist > stock.macdHistPrev) && (stock.macdHist >= -0.15);
           const isKdGoldenCross = (stock.k9 > stock.d9) && (stock.k9Prev <= stock.d9Prev);
@@ -458,7 +456,6 @@
           }
         }
 
-        // 條件：昨日漲停股 (漲幅 >= 9.0%)
         if (filters.limitup) {
           const changeRate = parseFloat(stock.changeRate) || 0;
           if (changeRate < 9.0) {
@@ -559,7 +556,7 @@
       const pageData = filteredData.slice(startIdx, startIdx + pageSize);
 
       if (filteredData.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="16" class="py-12 text-center text-slate-500">查無符合條件的股票。若處於「我的自選」模式，請先點擊股票旁的星號加入自選，或點擊右上角「匯入」代碼。</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="17" class="py-12 text-center text-slate-500">查無符合條件的股票。若處於「我的自選」模式，請先點擊股票旁的星號加入自選，或點擊右上角「匯入」代碼。</td></tr>`;
         document.getElementById('page-info').innerText = "0 筆";
         return;
       }
@@ -609,7 +606,7 @@
                </div>
              </div>`;
 
-        // KD (9,3,3) 顯示與黃金交叉判定
+        // KD (9,3,3) 顯示
         const kVal = item.k9 ?? 50.0;
         const dVal = item.d9 ?? 50.0;
         const isKdGoldToday = (kVal > dVal) && ((item.k9Prev ?? kVal) <= (item.d9Prev ?? dVal));
@@ -656,6 +653,19 @@
         const bigHolderDetailBadge = item.bigHolderStreak > 0
           ? `<div class="text-[11px]"><span class="text-indigo-300 font-bold">+${item.bigHolderStreak} 週</span> <span class="${diffColor} text-[10px] font-sans">(${diffSign}${item.bigHolderDiff.toFixed(2)}%)</span></div>`
           : `<div class="text-[11px] text-slate-500">0 週 <span class="${diffColor} text-[10px] font-sans">(${diffSign}${item.bigHolderDiff.toFixed(2)}%)</span></div>`;
+
+        // 風報比 (Risk-Reward Ratio) 顯示
+        const rrTooltip = `60日壓力目標: ${item.targetPrice.toFixed(1)} | 近期支撐防線: ${item.supportPrice.toFixed(1)}`;
+        let rrBadge = '';
+        if (item.isBreakout60) {
+          rrBadge = `<span title="${rrTooltip}" class="text-fuchsia-300 font-bold bg-fuchsia-950/80 border border-fuchsia-700 px-1.5 py-0.5 rounded text-[11px] font-sans cursor-help whitespace-nowrap">突破新高</span>`;
+        } else if (item.riskReward >= 2.0) {
+          rrBadge = `<span title="${rrTooltip}" class="text-teal-300 font-bold bg-teal-950/80 border border-teal-700 px-1.5 py-0.5 rounded text-[11px] cursor-help whitespace-nowrap">${item.riskReward.toFixed(2)}</span>`;
+        } else if (item.riskReward >= 1.0) {
+          rrBadge = `<span title="${rrTooltip}" class="text-amber-300 font-semibold text-[11px] cursor-help whitespace-nowrap">${item.riskReward.toFixed(2)}</span>`;
+        } else {
+          rrBadge = `<span title="${rrTooltip}" class="text-slate-400 text-[11px] cursor-help whitespace-nowrap">${item.riskReward.toFixed(2)}</span>`;
+        }
 
         const isStarred = userWatchlist.has(String(item.code));
         const starBtn = isStarred
@@ -716,6 +726,9 @@
             <td class="py-3 px-3">
               ${bigHolderDetailBadge}
             </td>
+            <td class="py-3 px-3">
+              ${rrBadge}
+            </td>
           </tr>
         `;
       }).join('');
@@ -735,10 +748,11 @@
     function exportCSV() {
       if (filteredData.length === 0) return alert("無資料可匯出！");
       const isWatchlistMode = filters.watchlist;
-      let csv = "自選,市場,股票代號,股票名稱,產業別,開盤價,收盤價,漲跌幅,當前PE,官方財報EPS,近4季累計EPS,近4季EPS大於0,月線乖離率(%),MACD柱狀圖,前日MACD柱狀圖,K9,D9,量比,昨日成交量,外資近3日累買,投信近3日累買,外資連買日數,投信連買日數,大戶人數,大戶持股比例(%),TDCC大戶連增週數,大戶增減量(%)\n";
+      let csv = "自選,市場,股票代號,股票名稱,產業別,開盤價,收盤價,漲跌幅,當前PE,官方財報EPS,近4季累計EPS,近4季EPS大於0,月線乖離率(%),MACD柱狀圖,前日MACD柱狀圖,K9,D9,量比,昨日成交量,外資近3日累買,投信近3日累買,外資連買日數,投信連買日數,大戶人數,大戶持股比例(%),TDCC大戶連增週數,大戶增減量(%),風報比(R/R),60日目標價,近期支撐價\n";
       filteredData.forEach(s => {
         const isStar = userWatchlist.has(String(s.code)) ? '是' : '否';
-        csv += `${isStar},${s.market},${s.code},${s.name},${s.industry},${s.openPrice},${s.price},${s.changeRate}%,${s.pe},${s.eps},${s.eps4Q},${s.isEps4QPositive?'是':'否'},${s.bias20}%,${s.macdHist},${s.macdHistPrev},${s.k9},${s.d9},${s.volumeRatio},${s.yesterdayVol},${s.foreignNet3d},${s.trustNet3d},${s.foreignStreak},${s.trustStreak},${s.bigHolderCount},${s.bigHolderRatio}%,${s.bigHolderStreak},${s.bigHolderDiff}%\n`;
+        const rrText = s.isBreakout60 ? '突破新高' : s.riskReward;
+        csv += `${isStar},${s.market},${s.code},${s.name},${s.industry},${s.openPrice},${s.price},${s.changeRate}%,${s.pe},${s.eps},${s.eps4Q},${s.isEps4QPositive?'是':'否'},${s.bias20}%,${s.macdHist},${s.macdHistPrev},${s.k9},${s.d9},${s.volumeRatio},${s.yesterdayVol},${s.foreignNet3d},${s.trustNet3d},${s.foreignStreak},${s.trustStreak},${s.bigHolderCount},${s.bigHolderRatio}%,${s.bigHolderStreak},${s.bigHolderDiff}%,${rrText},${s.targetPrice},${s.supportPrice}\n`;
       });
       const blob = new Blob(["\uFEFF" + csv], { type: 'text/csv;charset=utf-8;' });
       const url = URL.createObjectURL(blob);
