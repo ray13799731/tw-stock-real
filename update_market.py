@@ -448,6 +448,70 @@ def fetch_financial_metrics():
     return pe_dict, eps_dict
 
 # -------------------------------------------------------------------------
+# 5.5 抓取當日融資融券餘額變化 (上市 TWSE MI_MARGN + 上櫃 TPEx)
+# -------------------------------------------------------------------------
+def fetch_margin_trading_changes():
+    margin_dict = {}
+    print("正在請求證交所 (TWSE) 上市融資融券彙總 (MI_MARGN)...")
+    try:
+        url_twse = "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?response=json&selectType=ALL"
+        res = requests.get(url_twse, headers=HEADERS, timeout=25)
+        if res.status_code == 200:
+            data = res.json()
+            rows = []
+            if 'tables' in data:
+                for t in data['tables']:
+                    if '融資融券彙總' in t.get('title', ''):
+                        rows = t.get('data', [])
+                        break
+            for r in rows:
+                code = str(r[0]).strip()
+                if len(code) != 4 or not code.isdigit():
+                    continue
+                margin_prev = int(clean_number(r[5]))
+                margin_curr = int(clean_number(r[6]))
+                short_prev = int(clean_number(r[11]))
+                short_curr = int(clean_number(r[12]))
+                margin_dict[code] = {
+                    "marginChange": margin_curr - margin_prev,
+                    "shortChange": short_curr - short_prev,
+                    "marginBalance": margin_curr,
+                    "shortBalance": short_curr
+                }
+            print(f"成功取得上市融資融券資料，共 {len(margin_dict)} 檔。")
+    except Exception as e:
+        print(f"上市融資融券抓取異常: {e}")
+
+    print("正在請求櫃買中心 (TPEx) 上櫃融資融券明細...")
+    tpex_count = 0
+    try:
+        url_tpex = "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_margin_balance"
+        res = requests.get(url_tpex, headers=HEADERS, timeout=25)
+        if res.status_code == 200:
+            items = res.json()
+            if isinstance(items, list):
+                for item in items:
+                    code = str(item.get("SecuritiesCompanyCode") or item.get("Code") or "").strip()
+                    if len(code) != 4 or not code.isdigit():
+                        continue
+                    margin_prev = int(clean_number(item.get("MarginPurchasePreviousBalance") or item.get("前資餘額(張)") or 0))
+                    margin_curr = int(clean_number(item.get("MarginPurchaseBalance") or item.get("資餘額(張)") or 0))
+                    short_prev = int(clean_number(item.get("ShortSalePreviousBalance") or item.get("前券餘額(張)") or 0))
+                    short_curr = int(clean_number(item.get("ShortSaleBalance") or item.get("券餘額(張)") or 0))
+                    margin_dict[code] = {
+                        "marginChange": margin_curr - margin_prev,
+                        "shortChange": short_curr - short_prev,
+                        "marginBalance": margin_curr,
+                        "shortBalance": short_curr
+                    }
+                    tpex_count += 1
+                print(f"成功取得上櫃融資融券資料，共 {tpex_count} 檔。")
+    except Exception as e:
+        print(f"上櫃融資融券抓取異常: {e}")
+
+    return margin_dict
+
+# -------------------------------------------------------------------------
 # 6. yfinance 批次下載真實日 K 線 (MA20, MA60, MACD, KD, 風報比 R/R)
 # -------------------------------------------------------------------------
 def fetch_real_kline_technicals(quotes):
@@ -521,7 +585,6 @@ def fetch_real_kline_technicals(quotes):
                     high_60 = float(highs.tail(60).max())
                     low_10 = float(lows.tail(10).min())
 
-                    # 支撐價：取 MA20 與近 10 日低點中較高者（但若 MA20 >= 收盤價，退回取近 10 日低點）
                     if cur_ma20 < cur_close and low_10 < cur_close:
                         support_price = max(cur_ma20, low_10)
                     elif low_10 < cur_close:
@@ -534,7 +597,7 @@ def fetch_real_kline_technicals(quotes):
                     risk = max(0.01, cur_close - support_price)
 
                     if is_breakout_60:
-                        risk_reward = 9.99  # 排序時讓突破新高排在最前
+                        risk_reward = 9.99
                     else:
                         risk_reward = round(min(9.9, reward / risk), 2)
 
@@ -568,7 +631,7 @@ def fetch_real_kline_technicals(quotes):
 
 def main():
     print("==================================================")
-    print("啟動全市場 100% 真實數據量價籌碼整合資料管線")
+    print("啟動全市場真實數據量價籌碼整合資料管線")
     print(f"執行時間: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     print("==================================================")
 
@@ -581,6 +644,7 @@ def main():
     rolling_chips = update_chips_rolling_cache(today_chips)
     holders_data = update_holders_rolling_cache()
     pe_data, eps_data = fetch_financial_metrics()
+    margin_data = fetch_margin_trading_changes()
     tech_data = fetch_real_kline_technicals(quotes)
 
     output = []
@@ -631,6 +695,8 @@ def main():
         big_holder_count = h.get('bigHolderCount', 0)
         big_holder_diff = h['bigHolderDiff']
 
+        m = margin_data.get(code, {"marginChange": 0, "shortChange": 0, "marginBalance": 0, "shortBalance": 0})
+
         output.append({
             "code": code,
             "name": q['name'],
@@ -669,13 +735,17 @@ def main():
             "bigHolderStreak": big_holder_streak,
             "bigHolderRatio": big_holder_ratio,
             "bigHolderCount": big_holder_count,
-            "bigHolderDiff": big_holder_diff
+            "bigHolderDiff": big_holder_diff,
+            "marginChange": m['marginChange'],
+            "shortChange": m['shortChange'],
+            "marginBalance": m['marginBalance'],
+            "shortBalance": m['shortBalance']
         })
 
     with open("market_stocks.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"成功輸出 100% 真實數據之全市場股票！共計 {len(output)} 檔至 market_stocks.json")
+    print(f"成功輸出全市場股票！共計 {len(output)} 檔至 market_stocks.json")
 
 if __name__ == "__main__":
     main()
