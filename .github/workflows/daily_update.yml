@@ -1,9 +1,10 @@
-name: 臺股篩選器
+name: Daily Taiwan Stock Market Data Update
 
 on:
   schedule:
-    # UTC 08:00 = 台灣時間 (UTC+8) 下午 16:00（週一至週五）
-    - cron: '0 8 * * 1-5'
+    # UTC 13:00 = 台灣時間 (UTC+8) 晚上 21:00（週一至週五）
+    # 確保收盤價、三大法人、以及晚上 20:00~21:00 公布的當日融資融券皆已更新
+    - cron: '0 13 * * 1-5'
   
   # 允許在 GitHub Actions 頁面隨時點擊「Run workflow」手動立即更新
   workflow_dispatch:
@@ -39,6 +40,7 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add market_stocks.json chips_history.json holders_history.json
+          # 僅在資料有實際變動時才執行 commit，避免休市日產生空提交
           if ! git diff --staged --quiet; then
             git commit -m "Auto-update TW stock market data ($(TZ='Asia/Taipei' date +'%Y-%m-%d %H:%M'))"
             git push
