@@ -24,10 +24,10 @@
         </div>
         <div>
           <div class="flex items-center gap-2">
-            <h1 class="text-xl font-bold tracking-tight text-white">台股全市場 100% 真實量價籌碼選股系統</h1>
-            <span class="text-xs bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-2 py-0.5 rounded-full font-mono">100% 真實資料庫</span>
+            <h1 class="text-xl font-bold tracking-tight text-white">台股全市場量價籌碼選股系統</h1>
+            <span class="text-xs bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 px-2 py-0.5 rounded-full font-mono">真實資料庫</span>
           </div>
-          <p class="text-xs text-slate-400">官方三大法人日報・外資與投信連買・TDCC 集保千張大戶・MACD / KD / 風報比 (R/R)</p>
+          <p class="text-xs text-slate-400">官方三大法人・TDCC 集保大戶・融資融券變化・MACD / KD / 風報比 (R/R)</p>
         </div>
       </div>
 
@@ -185,7 +185,9 @@
               <th class="py-3 px-3 cursor-pointer hover:text-white text-indigo-300 font-semibold" onclick="sortBy('trustStreak')">投信連買 <i class="fa-solid fa-sort ml-1"></i></th>
               <th class="py-3 px-3 cursor-pointer hover:text-white text-fuchsia-300 font-semibold" onclick="sortBy('bigHolderRatio')">大戶人數及持股比例 <i class="fa-solid fa-sort ml-1"></i></th>
               <th class="py-3 px-3 cursor-pointer hover:text-white text-indigo-300 font-semibold" onclick="sortBy('bigHolderDiff')">TDCC大戶連增 (增減量) <i class="fa-solid fa-sort ml-1"></i></th>
-              <!-- 新增風報比欄位（最後一欄） -->
+              <!-- 新增融資餘額變化與融券餘額變化欄位 -->
+              <th class="py-3 px-3 cursor-pointer hover:text-sky-300 text-sky-400 font-semibold" onclick="sortBy('marginChange')" title="今日融資餘額 - 前日融資餘額（負值代表散戶退場、籌碼安定）">融資變化 (張) <i class="fa-solid fa-sort ml-1"></i></th>
+              <th class="py-3 px-3 cursor-pointer hover:text-orange-300 text-orange-400 font-semibold" onclick="sortBy('shortChange')" title="今日融券餘額 - 前日融券餘額（負值代表空單回補）">融券變化 (張) <i class="fa-solid fa-sort ml-1"></i></th>
               <th class="py-3 px-3 cursor-pointer hover:text-teal-300 text-teal-400 font-semibold" onclick="sortBy('riskReward')" title="公式：(60日高點 - 收盤價) ÷ (收盤價 - 支撐價)">風報比 (R/R) <i class="fa-solid fa-sort ml-1"></i></th>
             </tr>
           </thead>
@@ -330,7 +332,6 @@
           }
         } catch (e) {}
 
-        // 加上時間戳記防止瀏覽器讀取舊快取
         const response = await fetch('./market_stocks.json?t=' + Date.now());
         if (!response.ok) throw new Error("JSON not found");
         rawMarketData = await response.json();
@@ -338,7 +339,7 @@
         sanitizeFinancialData();
 
         statusEl.className = "flex items-center gap-2 px-3 py-1.5 rounded-lg bg-emerald-950/60 border border-emerald-800 text-xs text-emerald-300";
-        statusEl.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400"></span><span>100% 真實資料庫 (${rawMarketData.length} 檔)</span>`;
+        statusEl.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400"></span><span>真實資料庫 (${rawMarketData.length} 檔)</span>`;
       } catch (err) {
         statusEl.className = "flex items-center gap-2 px-3 py-1.5 rounded-lg bg-rose-950/60 border border-rose-800 text-xs text-rose-300";
         statusEl.innerHTML = `<span class="w-2 h-2 rounded-full bg-rose-400"></span><span>載入中或檔案建置中</span>`;
@@ -368,6 +369,11 @@
         item.bigHolderCount = Number(item.bigHolderCount) || 0;
         item.bigHolderDiff = parseFloat(item.bigHolderDiff) || 0.0;
         item.bigHolderStreak = Number(item.bigHolderStreak) || 0;
+
+        item.marginChange = Number(item.marginChange) || 0;
+        item.shortChange = Number(item.shortChange) || 0;
+        item.marginBalance = Number(item.marginBalance) || 0;
+        item.shortBalance = Number(item.shortBalance) || 0;
 
         item.eps4Q = parseFloat(item.eps4Q) || (item.pe > 0 && item.price > 0 ? parseFloat((item.price / item.pe).toFixed(2)) : item.eps);
         item.isEps4QPositive = (item.isEps4QPositive !== undefined) ? Boolean(item.isEps4QPositive) : (item.eps4Q > 0);
@@ -556,7 +562,7 @@
       const pageData = filteredData.slice(startIdx, startIdx + pageSize);
 
       if (filteredData.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="17" class="py-12 text-center text-slate-500">查無符合條件的股票。若處於「我的自選」模式，請先點擊股票旁的星號加入自選，或點擊右上角「匯入」代碼。</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="19" class="py-12 text-center text-slate-500">查無符合條件的股票。若處於「我的自選」模式，請先點擊股票旁的星號加入自選，或點擊右上角「匯入」代碼。</td></tr>`;
         document.getElementById('page-info').innerText = "0 筆";
         return;
       }
@@ -654,6 +660,18 @@
           ? `<div class="text-[11px]"><span class="text-indigo-300 font-bold">+${item.bigHolderStreak} 週</span> <span class="${diffColor} text-[10px] font-sans">(${diffSign}${item.bigHolderDiff.toFixed(2)}%)</span></div>`
           : `<div class="text-[11px] text-slate-500">0 週 <span class="${diffColor} text-[10px] font-sans">(${diffSign}${item.bigHolderDiff.toFixed(2)}%)</span></div>`;
 
+        // 融資餘額變化顯示 (減少 = 籌碼安定，凸顯綠色)
+        const mChg = item.marginChange || 0;
+        const mSign = mChg > 0 ? '+' : '';
+        const mColor = mChg < 0 ? 'text-emerald-400 font-bold' : (mChg > 0 ? 'text-rose-400' : 'text-slate-500');
+        const marginBadge = `<span title="融資餘額: ${item.marginBalance.toLocaleString()} 張" class="${mColor} text-[11px] cursor-help whitespace-nowrap">${mSign}${mChg.toLocaleString()}</span>`;
+
+        // 融券餘額變化顯示 (減少 = 空單回補，凸顯綠色)
+        const sChg = item.shortChange || 0;
+        const sSign = sChg > 0 ? '+' : '';
+        const sColor = sChg < 0 ? 'text-emerald-400 font-bold' : (sChg > 0 ? 'text-rose-400' : 'text-slate-500');
+        const shortBadge = `<span title="融券餘額: ${item.shortBalance.toLocaleString()} 張" class="${sColor} text-[11px] cursor-help whitespace-nowrap">${sSign}${sChg.toLocaleString()}</span>`;
+
         // 風報比 (Risk-Reward Ratio) 顯示
         const rrTooltip = `60日壓力目標: ${item.targetPrice.toFixed(1)} | 近期支撐防線: ${item.supportPrice.toFixed(1)}`;
         let rrBadge = '';
@@ -727,6 +745,12 @@
               ${bigHolderDetailBadge}
             </td>
             <td class="py-3 px-3">
+              ${marginBadge}
+            </td>
+            <td class="py-3 px-3">
+              ${shortBadge}
+            </td>
+            <td class="py-3 px-3">
               ${rrBadge}
             </td>
           </tr>
@@ -748,11 +772,11 @@
     function exportCSV() {
       if (filteredData.length === 0) return alert("無資料可匯出！");
       const isWatchlistMode = filters.watchlist;
-      let csv = "自選,市場,股票代號,股票名稱,產業別,開盤價,收盤價,漲跌幅,當前PE,官方財報EPS,近4季累計EPS,近4季EPS大於0,月線乖離率(%),MACD柱狀圖,前日MACD柱狀圖,K9,D9,量比,昨日成交量,外資近3日累買,投信近3日累買,外資連買日數,投信連買日數,大戶人數,大戶持股比例(%),TDCC大戶連增週數,大戶增減量(%),風報比(R/R),60日目標價,近期支撐價\n";
+      let csv = "自選,市場,股票代號,股票名稱,產業別,開盤價,收盤價,漲跌幅,當前PE,官方財報EPS,近4季累計EPS,近4季EPS大於0,月線乖離率(%),MACD柱狀圖,前日MACD柱狀圖,K9,D9,量比,昨日成交量,外資近3日累買,投信近3日累買,外資連買日數,投信連買日數,大戶人數,大戶持股比例(%),TDCC大戶連增週數,大戶增減量(%),融資餘額變化(張),融券餘額變化(張),風報比(R/R),60日目標價,近期支撐價\n";
       filteredData.forEach(s => {
         const isStar = userWatchlist.has(String(s.code)) ? '是' : '否';
         const rrText = s.isBreakout60 ? '突破新高' : s.riskReward;
-        csv += `${isStar},${s.market},${s.code},${s.name},${s.industry},${s.openPrice},${s.price},${s.changeRate}%,${s.pe},${s.eps},${s.eps4Q},${s.isEps4QPositive?'是':'否'},${s.bias20}%,${s.macdHist},${s.macdHistPrev},${s.k9},${s.d9},${s.volumeRatio},${s.yesterdayVol},${s.foreignNet3d},${s.trustNet3d},${s.foreignStreak},${s.trustStreak},${s.bigHolderCount},${s.bigHolderRatio}%,${s.bigHolderStreak},${s.bigHolderDiff}%,${rrText},${s.targetPrice},${s.supportPrice}\n`;
+        csv += `${isStar},${s.market},${s.code},${s.name},${s.industry},${s.openPrice},${s.price},${s.changeRate}%,${s.pe},${s.eps},${s.eps4Q},${s.isEps4QPositive?'是':'否'},${s.bias20}%,${s.macdHist},${s.macdHistPrev},${s.k9},${s.d9},${s.volumeRatio},${s.yesterdayVol},${s.foreignNet3d},${s.trustNet3d},${s.foreignStreak},${s.trustStreak},${s.bigHolderCount},${s.bigHolderRatio}%,${s.bigHolderStreak},${s.bigHolderDiff}%,${s.marginChange},${s.shortChange},${rrText},${s.targetPrice},${s.supportPrice}\n`;
       });
       const blob = new Blob(["\uFEFF" + csv], { type: 'text/csv;charset=utf-8;' });
       const url = URL.createObjectURL(blob);
